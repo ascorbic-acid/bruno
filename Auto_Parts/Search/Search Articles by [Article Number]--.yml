@@ -1,0 +1,103 @@
+info:
+  name: Search Articles by [Article Number]**
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/articles/search-by-article-no?langId=4&articleNo=C%202029"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  params:
+    - name: langId
+      value: "4"
+      type: query
+    - name: articleNo
+      value: C%202029
+      type: query
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/search-by-article-no?langId=4&articleNo=C%202029"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      params:
+        - name: langId
+          value: "4"
+          type: query
+        - name: articleNo
+          value: C%202029
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 07:11:40 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 07:11:40 GMT
+        - name: vary
+          value: Accept-Encoding
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19986"
+        - name: x-ratelimit-requests-reset
+          value: "2538392"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: dff90bffb9dd0d18533ca3b4699a8418c29802cc25d5c50fb16763f29615003c
+      body:
+        type: json
+        data: |-
+          {
+            "articleNo": "C%202029",
+            "countArticles": null,
+            "articles": null
+          }

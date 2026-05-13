@@ -1,0 +1,128 @@
+info:
+  name: Get Article all Media
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{base_url}}/articles/article-all-media-info"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  body:
+    type: form-urlencoded
+    data:
+      - name: langId
+        value: "4"
+      - name: articleId
+        value: "125"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/article-all-media-info"
+      method: POST
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      body:
+        type: form-urlencoded
+        data:
+          - name: langId
+            value: "4"
+          - name: articleId
+            value: "125"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 07:19:20 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 07:19:20 GMT
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: vary
+          value: Accept-Encoding
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19981"
+        - name: x-ratelimit-requests-reset
+          value: "2537932"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: d7ff55408f1b5eafe0d4bd649afde1c9cc185493b8b5a88a2c15671b787fa0a3
+      body:
+        type: json
+        data: |-
+          [
+            {
+              "articleMediaType": "JPEG",
+              "articleMediaFileName": "42a582934b5b5a50ee74236c088af79c7300d1f9.webp",
+              "supplierId": 30,
+              "mediaInformation": "Picture",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/30/42a582934b5b5a50ee74236c088af79c7300d1f9.webp"
+            },
+            {
+              "articleMediaType": "JPEG",
+              "articleMediaFileName": "9b7ea545dfe75fd8d597282ff4a4ca62ae78e09f.webp",
+              "supplierId": 30,
+              "mediaInformation": "Picture",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/30/9b7ea545dfe75fd8d597282ff4a4ca62ae78e09f.webp"
+            },
+            {
+              "articleMediaType": "JPG",
+              "articleMediaFileName": "3ab47e1a20d207c2c6e954f0cf84d1de0403c914.webp",
+              "supplierId": 30,
+              "mediaInformation": "Picture",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/30/3ab47e1a20d207c2c6e954f0cf84d1de0403c914.webp"
+            },
+            {
+              "articleMediaType": "JPEG",
+              "articleMediaFileName": "15b81d979b16ab523adfbfcae5edcfe258b62fdc.webp",
+              "supplierId": 30,
+              "mediaInformation": "Picture",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/30/15b81d979b16ab523adfbfcae5edcfe258b62fdc.webp"
+            }
+          ]

@@ -1,0 +1,1303 @@
+info:
+  name: Cross-References OENumber by Article ID
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: "{{base_url}}/artlookup/select-article-cross-references-partial-match?langId=4&articleId=1145939"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  params:
+    - name: langId
+      value: "4"
+      type: query
+    - name: articleId
+      value: "1145939"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/artlookup/select-article-cross-references-partial-match?langId=4&articleId=2880956"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      params:
+        - name: langId
+          value: "4"
+          type: query
+        - name: articleId
+          value: "2880956"
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 07:04:47 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: expires
+          value: Thu, 23 Apr 2026 07:04:47 GMT
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: vary
+          value: Accept-Encoding
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19991"
+        - name: x-ratelimit-requests-reset
+          value: "2538805"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: a23b631bef7d7c9e8e91e7c7b386017e850187b6160a17b5e686d5d1febdacb9
+      body:
+        type: json
+        data: |-
+          {
+            "countArticles": 121,
+            "articles": [
+              {
+                "articleId": 969356,
+                "articleNo": "10C0519-OYO",
+                "supplierName": "Oyodo",
+                "supplierId": 6984,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "04506af788e64c08c4b5f89f448ea059bd4a4cfa.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6984/04506af788e64c08c4b5f89f448ea059bd4a4cfa.webp"
+              },
+              {
+                "articleId": 969356,
+                "articleNo": "10C0519-OYO",
+                "supplierName": "Oyodo",
+                "supplierId": 6984,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "ee750904ccd9ecf1f0eee162d299090e70a24bf0.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6984/ee750904ccd9ecf1f0eee162d299090e70a24bf0.webp"
+              },
+              {
+                "articleId": 1667411,
+                "articleNo": "1840",
+                "supplierName": "AIRTEX",
+                "supplierId": 220,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "ef41cdd6591e98bd577017ff8b245a9035829f35.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/220/ef41cdd6591e98bd577017ff8b245a9035829f35.webp"
+              },
+              {
+                "articleId": 2935601,
+                "articleNo": "35H17",
+                "supplierName": "JAPKO",
+                "supplierId": 481,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "e80772444a8a52dbd3dc4f74979a9c5069496834.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/481/e80772444a8a52dbd3dc4f74979a9c5069496834.webp"
+              },
+              {
+                "articleId": 2935601,
+                "articleNo": "35H17",
+                "supplierName": "JAPKO",
+                "supplierId": 481,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "3d497940ec0169e7e2127dffc95b9689ebe6935f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/481/3d497940ec0169e7e2127dffc95b9689ebe6935f.webp"
+              },
+              {
+                "articleId": 3375707,
+                "articleNo": "4500-0361-SX",
+                "supplierName": "STELLOX",
+                "supplierId": 4595,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "28bb9f38c9bb42e3d5fbc0d908e1388e3e3d927f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4595/28bb9f38c9bb42e3d5fbc0d908e1388e3e3d927f.webp"
+              },
+              {
+                "articleId": 3712850,
+                "articleNo": "529243",
+                "supplierName": "VALEO",
+                "supplierId": 21,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 5383894,
+                "articleNo": "987972",
+                "supplierName": "GK",
+                "supplierId": 181,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6a6d58d3b606303734f60f6228601b15cb062615.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/181/6a6d58d3b606303734f60f6228601b15cb062615.webp"
+              },
+              {
+                "articleId": 5383894,
+                "articleNo": "987972",
+                "supplierName": "GK",
+                "supplierId": 181,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "07b33d79ef42644d0b3ac5e2fd329538ddab9ed1.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/181/07b33d79ef42644d0b3ac5e2fd329538ddab9ed1.webp"
+              },
+              {
+                "articleId": 5619603,
+                "articleNo": "ADG09165",
+                "supplierName": "BLUE PRINT",
+                "supplierId": 350,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "e7b6bbb619b19ec1948ad23b2e7e7bef95268da2.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/350/e7b6bbb619b19ec1948ad23b2e7e7bef95268da2.webp"
+              },
+              {
+                "articleId": 5619603,
+                "articleNo": "ADG09165",
+                "supplierName": "BLUE PRINT",
+                "supplierId": 350,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "474a2f81f3990f702cce5d7cae1228831e764dbc.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/350/474a2f81f3990f702cce5d7cae1228831e764dbc.webp"
+              },
+              {
+                "articleId": 5619603,
+                "articleNo": "ADG09165",
+                "supplierName": "BLUE PRINT",
+                "supplierId": 350,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "53cda97e8bd0d6e1e82198d01e54dbde4b2a1795.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/350/53cda97e8bd0d6e1e82198d01e54dbde4b2a1795.webp"
+              },
+              {
+                "articleId": 5619603,
+                "articleNo": "ADG09165",
+                "supplierName": "BLUE PRINT",
+                "supplierId": 350,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "a2c2f70ee03c294eb6f1b80c1c413b6ba6eaa3fa.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/350/a2c2f70ee03c294eb6f1b80c1c413b6ba6eaa3fa.webp"
+              },
+              {
+                "articleId": 5619603,
+                "articleNo": "ADG09165",
+                "supplierName": "BLUE PRINT",
+                "supplierId": 350,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "38f9ffc62849cfa85e0ae1b5e04268e0e489f44b.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/350/38f9ffc62849cfa85e0ae1b5e04268e0e489f44b.webp"
+              },
+              {
+                "articleId": 5685045,
+                "articleNo": "AIS-WPY038",
+                "supplierName": "MDR",
+                "supplierId": 4773,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "708cf6b67f5197f5b19d7eefbffdc1de6f12a36b.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4773/708cf6b67f5197f5b19d7eefbffdc1de6f12a36b.webp"
+              },
+              {
+                "articleId": 5685045,
+                "articleNo": "AIS-WPY038",
+                "supplierName": "MDR",
+                "supplierId": 4773,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "657be5eeb5342118cf1b1573548d94885e4875b2.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4773/657be5eeb5342118cf1b1573548d94885e4875b2.webp"
+              },
+              {
+                "articleId": 5685045,
+                "articleNo": "AIS-WPY038",
+                "supplierName": "MDR",
+                "supplierId": 4773,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "7cc610e853461e54b0a1415c79f38f86d2cd1986.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4773/7cc610e853461e54b0a1415c79f38f86d2cd1986.webp"
+              },
+              {
+                "articleId": 5747715,
+                "articleNo": "AQ-2314",
+                "supplierName": "OPTIMAL",
+                "supplierId": 129,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "6ec438ac80ec980687970fd7fb93c667fa09c326.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/129/6ec438ac80ec980687970fd7fb93c667fa09c326.webp"
+              },
+              {
+                "articleId": 5747715,
+                "articleNo": "AQ-2314",
+                "supplierName": "OPTIMAL",
+                "supplierId": 129,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "44de13654c0736be9cbf7b26868939e05450f960.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/129/44de13654c0736be9cbf7b26868939e05450f960.webp"
+              },
+              {
+                "articleId": 5747715,
+                "articleNo": "AQ-2314",
+                "supplierName": "OPTIMAL",
+                "supplierId": 129,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "2e964ec71cb3bbf6aab3c5bb2735bdccd61e9e1e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/129/2e964ec71cb3bbf6aab3c5bb2735bdccd61e9e1e.webp"
+              },
+              {
+                "articleId": 5747715,
+                "articleNo": "AQ-2314",
+                "supplierName": "OPTIMAL",
+                "supplierId": 129,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "2fdec8997f674b90ffce321d04544ad5d19adbcb.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/129/2fdec8997f674b90ffce321d04544ad5d19adbcb.webp"
+              },
+              {
+                "articleId": 5747715,
+                "articleNo": "AQ-2314",
+                "supplierName": "OPTIMAL",
+                "supplierId": 129,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "385a28243fad6e3118eec999e04a8fed2b8cac0d.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/129/385a28243fad6e3118eec999e04a8fed2b8cac0d.webp"
+              },
+              {
+                "articleId": 6152556,
+                "articleNo": "BWP2202",
+                "supplierName": "BORG & BECK",
+                "supplierId": 475,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6e462af34f48932ad012f51b4227a2e238d3b491.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/475/6e462af34f48932ad012f51b4227a2e238d3b491.webp"
+              },
+              {
+                "articleId": 6368771,
+                "articleNo": "CP4404E",
+                "supplierName": "BGA",
+                "supplierId": 478,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9bdc49ac5b3ab625e1f114ccf3195d770dd7c2ac.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/478/9bdc49ac5b3ab625e1f114ccf3195d770dd7c2ac.webp"
+              },
+              {
+                "articleId": 6466432,
+                "articleNo": "CW-0289",
+                "supplierName": "LYNXAUTO",
+                "supplierId": 4600,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 6825215,
+                "articleNo": "EST-35-0H-H17",
+                "supplierName": "4X4 ESTANFI",
+                "supplierId": 6372,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "7e72191f602d67ed1d4b432857bd98d15ea4bd86.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6372/7e72191f602d67ed1d4b432857bd98d15ea4bd86.webp"
+              },
+              {
+                "articleId": 6825215,
+                "articleNo": "EST-35-0H-H17",
+                "supplierName": "4X4 ESTANFI",
+                "supplierId": 6372,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b42870aba15bf958e38b0637f458f23f66cfc793.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6372/b42870aba15bf958e38b0637f458f23f66cfc793.webp"
+              },
+              {
+                "articleId": 6871646,
+                "articleNo": "EWP318",
+                "supplierName": "COMLINE",
+                "supplierId": 421,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 6871889,
+                "articleNo": "EWPH0021",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "f49cb358686dc6a95ab43a688079f7ff255d7a40.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/f49cb358686dc6a95ab43a688079f7ff255d7a40.webp"
+              },
+              {
+                "articleId": 6871889,
+                "articleNo": "EWPH0021",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "ec4809cbb82f1290c4a472c2079e9d5df4b4cc61.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/ec4809cbb82f1290c4a472c2079e9d5df4b4cc61.webp"
+              },
+              {
+                "articleId": 7162676,
+                "articleNo": "FWP2202",
+                "supplierName": "FIRST LINE",
+                "supplierId": 407,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "3cf202f98d57b90ec73f70813fdf47d9864e8b9f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/407/3cf202f98d57b90ec73f70813fdf47d9864e8b9f.webp"
+              },
+              {
+                "articleId": 7403267,
+                "articleNo": "GWP5400",
+                "supplierName": "GATES-AU",
+                "supplierId": 4812,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "5dea8d411d7b20af74692898443886e2d80e0b07.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4812/5dea8d411d7b20af74692898443886e2d80e0b07.webp"
+              },
+              {
+                "articleId": 7403267,
+                "articleNo": "GWP5400",
+                "supplierName": "GATES-AU",
+                "supplierId": 4812,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "e1fbc5f83a9a8b75dac18f22e8a90cbdb29dd1aa.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4812/e1fbc5f83a9a8b75dac18f22e8a90cbdb29dd1aa.webp"
+              },
+              {
+                "articleId": 7403267,
+                "articleNo": "GWP5400",
+                "supplierName": "GATES-AU",
+                "supplierId": 4812,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c1983f93efd86cfad5269e5b6e9f04225473f016.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4812/c1983f93efd86cfad5269e5b6e9f04225473f016.webp"
+              },
+              {
+                "articleId": 7426026,
+                "articleNo": "H151I35",
+                "supplierName": "NPS",
+                "supplierId": 440,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c2fd6cebc779495ffe4330cd74da0894a936bb26.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/440/c2fd6cebc779495ffe4330cd74da0894a936bb26.webp"
+              },
+              {
+                "articleId": 7501390,
+                "articleNo": "HW-1064",
+                "supplierName": "KAVO PARTS",
+                "supplierId": 201,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "e8698efad001e147f63dc6849cda412659784dd2.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/201/e8698efad001e147f63dc6849cda412659784dd2.webp"
+              },
+              {
+                "articleId": 7584149,
+                "articleNo": "J1510333",
+                "supplierName": "HERTH+BUSS JAKOPARTS",
+                "supplierId": 55,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9793e028d3e5e498d0cb04d37ec7b63a1608df10.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/55/9793e028d3e5e498d0cb04d37ec7b63a1608df10.webp"
+              },
+              {
+                "articleId": 7644142,
+                "articleNo": "JAPPQ-H17",
+                "supplierName": "PEMEBLA",
+                "supplierId": 4652,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "11ac480178ab5872e28cfa0d6618c4ec567658a6.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4652/11ac480178ab5872e28cfa0d6618c4ec567658a6.webp"
+              },
+              {
+                "articleId": 7644142,
+                "articleNo": "JAPPQ-H17",
+                "supplierName": "PEMEBLA",
+                "supplierId": 4652,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "41fa212a7e05b4ca7dee3951f62b1dc0ca2d68ed.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4652/41fa212a7e05b4ca7dee3951f62b1dc0ca2d68ed.webp"
+              },
+              {
+                "articleId": 8229696,
+                "articleNo": "MWP-4H17",
+                "supplierName": "MDR",
+                "supplierId": 4773,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 8247857,
+                "articleNo": "N1510330",
+                "supplierName": "NIPPARTS",
+                "supplierId": 248,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "3fe4986ef22102c2f958d4ef51bb6e440f1791ce.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/248/3fe4986ef22102c2f958d4ef51bb6e440f1791ce.webp"
+              },
+              {
+                "articleId": 8438958,
+                "articleNo": "P7972",
+                "supplierName": "HEPU",
+                "supplierId": 178,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6a6d58d3b606303734f60f6228601b15cb062615.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/178/6a6d58d3b606303734f60f6228601b15cb062615.webp"
+              },
+              {
+                "articleId": 8438958,
+                "articleNo": "P7972",
+                "supplierName": "HEPU",
+                "supplierId": 178,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "07b33d79ef42644d0b3ac5e2fd329538ddab9ed1.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/178/07b33d79ef42644d0b3ac5e2fd329538ddab9ed1.webp"
+              },
+              {
+                "articleId": 8595910,
+                "articleNo": "PQ-H17",
+                "supplierName": "JAPANPARTS",
+                "supplierId": 156,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "82919dfdf2d89c127e88722b0f87a6099e0ab2e9.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/156/82919dfdf2d89c127e88722b0f87a6099e0ab2e9.webp"
+              },
+              {
+                "articleId": 8595910,
+                "articleNo": "PQ-H17",
+                "supplierName": "JAPANPARTS",
+                "supplierId": 156,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "a8fafec470a39e94bedaf0db2049ba00cb8c56a1.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/156/a8fafec470a39e94bedaf0db2049ba00cb8c56a1.webp"
+              },
+              {
+                "articleId": 8664892,
+                "articleNo": "QCP3789",
+                "supplierName": "QUINTON HAZELL",
+                "supplierId": 57,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "2bd5d3c6f6295aec8d6c7b3a5fb6666993226a3e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/57/2bd5d3c6f6295aec8d6c7b3a5fb6666993226a3e.webp"
+              },
+              {
+                "articleId": 9796811,
+                "articleNo": "WG1237859",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 10306974,
+                "articleNo": "WG2206308",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 10353700,
+                "articleNo": "WP-1491",
+                "supplierName": "ZEKKERT",
+                "supplierId": 4894,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9811d0a3d0387a6c816a86693163d242d89f707c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4894/9811d0a3d0387a6c816a86693163d242d89f707c.webp"
+              },
+              {
+                "articleId": 10362904,
+                "articleNo": "WPY-038",
+                "supplierName": "AISIN",
+                "supplierId": 166,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "ddeb832d7b09820aac7d5c1f202416f92e0f7c40.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/166/ddeb832d7b09820aac7d5c1f202416f92e0f7c40.webp"
+              },
+              {
+                "articleId": 10362904,
+                "articleNo": "WPY-038",
+                "supplierName": "AISIN",
+                "supplierId": 166,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "818ef0a9de0ff5812164a47b29cf9a0af025ea2e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/166/818ef0a9de0ff5812164a47b29cf9a0af025ea2e.webp"
+              },
+              {
+                "articleId": 10362904,
+                "articleNo": "WPY-038",
+                "supplierName": "AISIN",
+                "supplierId": 166,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "7cc610e853461e54b0a1415c79f38f86d2cd1986.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/166/7cc610e853461e54b0a1415c79f38f86d2cd1986.webp"
+              },
+              {
+                "articleId": 10362904,
+                "articleNo": "WPY-038",
+                "supplierName": "AISIN",
+                "supplierId": 166,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "657be5eeb5342118cf1b1573548d94885e4875b2.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/166/657be5eeb5342118cf1b1573548d94885e4875b2.webp"
+              },
+              {
+                "articleId": 10418458,
+                "articleNo": "YH-K157",
+                "supplierName": "GNS",
+                "supplierId": 6323,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "d6aed53ea655b16ddd355eb5348a95d3673ef96f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6323/d6aed53ea655b16ddd355eb5348a95d3673ef96f.webp"
+              },
+              {
+                "articleId": 13309663,
+                "articleNo": "DP1227",
+                "supplierName": "DAYCO-AU",
+                "supplierId": 4889,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "36209ee8b12a666ae73c55ad1eed09510fac1acd.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4889/36209ee8b12a666ae73c55ad1eed09510fac1acd.webp"
+              },
+              {
+                "articleId": 13309663,
+                "articleNo": "DP1227",
+                "supplierName": "DAYCO-AU",
+                "supplierId": 4889,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "bbed89eba3759c276151e9e94b27dad0483df17c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4889/bbed89eba3759c276151e9e94b27dad0483df17c.webp"
+              },
+              {
+                "articleId": 17156101,
+                "articleNo": "LWP 0802",
+                "supplierName": "LUZAR",
+                "supplierId": 4707,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "ce42ca818ec733284f2771c13da45a86c9b7b782.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4707/ce42ca818ec733284f2771c13da45a86c9b7b782.webp"
+              },
+              {
+                "articleId": 17156101,
+                "articleNo": "LWP 0802",
+                "supplierName": "LUZAR",
+                "supplierId": 4707,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "4ab10481d8bd80292e16b44a0e7c0d45775292e3.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4707/4ab10481d8bd80292e16b44a0e7c0d45775292e3.webp"
+              },
+              {
+                "articleId": 17156101,
+                "articleNo": "LWP 0802",
+                "supplierName": "LUZAR",
+                "supplierId": 4707,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "71941cf54d0e69bab6fcffd64929d6afa403c0ba.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4707/71941cf54d0e69bab6fcffd64929d6afa403c0ba.webp"
+              },
+              {
+                "articleId": 17156101,
+                "articleNo": "LWP 0802",
+                "supplierName": "LUZAR",
+                "supplierId": 4707,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "598c694b9e9c55a6a0af25244874fc928579ec65.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4707/598c694b9e9c55a6a0af25244874fc928579ec65.webp"
+              },
+              {
+                "articleId": 19143276,
+                "articleNo": "WG1489298",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 21054407,
+                "articleNo": "5481FB0023805",
+                "supplierName": "Frankberg",
+                "supplierId": 5481,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 58299606,
+                "articleNo": "TP5051",
+                "supplierName": "TREVI AUTOMOTIVE",
+                "supplierId": 4732,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 61003031,
+                "articleNo": "TWP1158",
+                "supplierName": "TRADEX FRANCE",
+                "supplierId": 6022,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "89bda30ae65ca98d9406b4dfadb09edceb55560a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6022/89bda30ae65ca98d9406b4dfadb09edceb55560a.webp"
+              },
+              {
+                "articleId": 61132303,
+                "articleNo": "ANB0605",
+                "supplierName": "ANDEL",
+                "supplierId": 7678,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b438ed7b836b5e7a80ea322d2bdb691549a9efb7.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7678/b438ed7b836b5e7a80ea322d2bdb691549a9efb7.webp"
+              },
+              {
+                "articleId": 80560793,
+                "articleNo": "WG2500485",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 84595985,
+                "articleNo": "1691010480",
+                "supplierName": "EUROREPAR",
+                "supplierId": 4391,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b4cd3f5b2cd416e38f11d663901a40d6a5c1cd56.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4391/b4cd3f5b2cd416e38f11d663901a40d6a5c1cd56.webp"
+              },
+              {
+                "articleId": 95798374,
+                "articleNo": "MWP-4H17",
+                "supplierName": "JAPOCAT",
+                "supplierId": 7395,
+                "articleProductName": "Water Pump, engine cooling Adaptable Quality",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "05844b8c385d5239ae778042cf9cc924b83f9576.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7395/05844b8c385d5239ae778042cf9cc924b83f9576.webp"
+              },
+              {
+                "articleId": 969363,
+                "articleNo": "10C0529-OYO",
+                "supplierName": "Oyodo",
+                "supplierId": 6984,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6e5998beff37578480c79c47864ac62e570a7d3b.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6984/6e5998beff37578480c79c47864ac62e570a7d3b.webp"
+              },
+              {
+                "articleId": 2909479,
+                "articleNo": "352316171274",
+                "supplierName": "MAGNETI MARELLI",
+                "supplierId": 95,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6514be86bd2b94ee85869b454071f853f7cf57ef.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/95/6514be86bd2b94ee85869b454071f853f7cf57ef.webp"
+              },
+              {
+                "articleId": 4947324,
+                "articleNo": "8600 43016",
+                "supplierName": "TRISCAN",
+                "supplierId": 108,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "af1c458d4583863c3c4bb536f64956f3f6968aa7.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/108/af1c458d4583863c3c4bb536f64956f3f6968aa7.webp"
+              },
+              {
+                "articleId": 4947324,
+                "articleNo": "8600 43016",
+                "supplierName": "TRISCAN",
+                "supplierId": 108,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c1ef8d2c0a2657fa0a49fcee09627b22912b98c4.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/108/c1ef8d2c0a2657fa0a49fcee09627b22912b98c4.webp"
+              },
+              {
+                "articleId": 5514677,
+                "articleNo": "A52-0717",
+                "supplierName": "ACKOJA",
+                "supplierId": 4081,
+                "articleProductName": "Water Pump, engine cooling EXPERT KITS +",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 5514678,
+                "articleNo": "A52-0717",
+                "supplierName": "ACKOJA",
+                "supplierId": 4364,
+                "articleProductName": "Water Pump, engine cooling EXPERT KITS +",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 7402272,
+                "articleNo": "GWHY-611A",
+                "supplierName": "GMB",
+                "supplierId": 6375,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 9131257,
+                "articleNo": "SM-WPH020",
+                "supplierName": "SpeedMate",
+                "supplierId": 4348,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 54971425,
+                "articleNo": "GWHY-611A",
+                "supplierName": "GMB Oceania",
+                "supplierId": 7661,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 68897851,
+                "articleNo": "TWP1150",
+                "supplierName": "TRADEX FRANCE",
+                "supplierId": 6022,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "89bda30ae65ca98d9406b4dfadb09edceb55560a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6022/89bda30ae65ca98d9406b4dfadb09edceb55560a.webp"
+              },
+              {
+                "articleId": 76490411,
+                "articleNo": "WG2569592",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 84137173,
+                "articleNo": "WPK-041V",
+                "supplierName": "AISIN-MEA",
+                "supplierId": 5644,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 84895669,
+                "articleNo": "WPK-041LV",
+                "supplierName": "AISIN-MEA",
+                "supplierId": 5644,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 85485741,
+                "articleNo": "WG2500486",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 3273808,
+                "articleNo": "42415",
+                "supplierName": "GATES-MX",
+                "supplierId": 6350,
+                "articleProductName": "Water Pump, engine cooling Premium Engine Water Pump",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "f6b8b49cbb1e154df2f9b9d096ea16b8b9e05359.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6350/f6b8b49cbb1e154df2f9b9d096ea16b8b9e05359.webp"
+              },
+              {
+                "articleId": 3273808,
+                "articleNo": "42415",
+                "supplierName": "GATES-MX",
+                "supplierId": 6350,
+                "articleProductName": "Water Pump, engine cooling Premium Engine Water Pump",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9ba7ac9506ec72a95f6a5d25d9baeea884d37a16.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6350/9ba7ac9506ec72a95f6a5d25d9baeea884d37a16.webp"
+              },
+              {
+                "articleId": 3273808,
+                "articleNo": "42415",
+                "supplierName": "GATES-MX",
+                "supplierId": 6350,
+                "articleProductName": "Water Pump, engine cooling Premium Engine Water Pump",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "95b8b37e8d80b50bcc35270ba8878a3bab0f2b6a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6350/95b8b37e8d80b50bcc35270ba8878a3bab0f2b6a.webp"
+              },
+              {
+                "articleId": 7403205,
+                "articleNo": "GWP4265",
+                "supplierName": "GATES-AU",
+                "supplierId": 4812,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "f6b8b49cbb1e154df2f9b9d096ea16b8b9e05359.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4812/f6b8b49cbb1e154df2f9b9d096ea16b8b9e05359.webp"
+              },
+              {
+                "articleId": 7403205,
+                "articleNo": "GWP4265",
+                "supplierName": "GATES-AU",
+                "supplierId": 4812,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9ba7ac9506ec72a95f6a5d25d9baeea884d37a16.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4812/9ba7ac9506ec72a95f6a5d25d9baeea884d37a16.webp"
+              },
+              {
+                "articleId": 7403205,
+                "articleNo": "GWP4265",
+                "supplierName": "GATES-AU",
+                "supplierId": 4812,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "95b8b37e8d80b50bcc35270ba8878a3bab0f2b6a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4812/95b8b37e8d80b50bcc35270ba8878a3bab0f2b6a.webp"
+              },
+              {
+                "articleId": 8170631,
+                "articleNo": "MMC010006",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "0b61cb2d4e8d1ad42e9f4f4277904c6a9a78ef57.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/0b61cb2d4e8d1ad42e9f4f4277904c6a9a78ef57.webp"
+              },
+              {
+                "articleId": 8170631,
+                "articleNo": "MMC010006",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "77f42cbea691f868b0eb63a67ea6b2841cedc290.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/77f42cbea691f868b0eb63a67ea6b2841cedc290.webp"
+              },
+              {
+                "articleId": 8170631,
+                "articleNo": "MMC010006",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "1f8a8cb24556ea0b9c81134dfb50b4519c0eb87e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/1f8a8cb24556ea0b9c81134dfb50b4519c0eb87e.webp"
+              },
+              {
+                "articleId": 8170631,
+                "articleNo": "MMC010006",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "a88c3477e4b99a58da2ea3338043700a0cb81ce0.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/a88c3477e4b99a58da2ea3338043700a0cb81ce0.webp"
+              },
+              {
+                "articleId": 8170631,
+                "articleNo": "MMC010006",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "e02c3093ba63a56262d249e2654197b364b42912.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/e02c3093ba63a56262d249e2654197b364b42912.webp"
+              },
+              {
+                "articleId": 38320113,
+                "articleNo": "721091",
+                "supplierName": "WXQP",
+                "supplierId": 6347,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b2e05901a66f87bfde6e72ea1e36df26112bc35e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6347/b2e05901a66f87bfde6e72ea1e36df26112bc35e.webp"
+              },
+              {
+                "articleId": 38320113,
+                "articleNo": "721091",
+                "supplierName": "WXQP",
+                "supplierId": 6347,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "274bfae7d0efb9030d9355b66d0f784cc15b2b2c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6347/274bfae7d0efb9030d9355b66d0f784cc15b2b2c.webp"
+              },
+              {
+                "articleId": 38320113,
+                "articleNo": "721091",
+                "supplierName": "WXQP",
+                "supplierId": 6347,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "4498cf99fdcc8e0240c84dff75821aad239a7e59.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6347/4498cf99fdcc8e0240c84dff75821aad239a7e59.webp"
+              },
+              {
+                "articleId": 38320113,
+                "articleNo": "721091",
+                "supplierName": "WXQP",
+                "supplierId": 6347,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "dc88ff7ee699fa64914c34b0e9350f2920d03df2.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6347/dc88ff7ee699fa64914c34b0e9350f2920d03df2.webp"
+              },
+              {
+                "articleId": 38320113,
+                "articleNo": "721091",
+                "supplierName": "WXQP",
+                "supplierId": 6347,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c35e7944d46c65fb0abe2869dbe107c495d789ae.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6347/c35e7944d46c65fb0abe2869dbe107c495d789ae.webp"
+              },
+              {
+                "articleId": 62249183,
+                "articleNo": "TWP1167",
+                "supplierName": "TRADEX FRANCE",
+                "supplierId": 6022,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "89bda30ae65ca98d9406b4dfadb09edceb55560a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6022/89bda30ae65ca98d9406b4dfadb09edceb55560a.webp"
+              },
+              {
+                "articleId": 72779471,
+                "articleNo": "WG2500489",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 79048885,
+                "articleNo": "WG2569595",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 84333757,
+                "articleNo": "WPK-649LV",
+                "supplierName": "AISIN-MEA",
+                "supplierId": 5644,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 1730047,
+                "articleNo": "192087001300",
+                "supplierName": "NE",
+                "supplierId": 4717,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 10283558,
+                "articleNo": "WG2179085",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 79870662,
+                "articleNo": "WG2500487",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 81905917,
+                "articleNo": "WG2569593",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 4947326,
+                "articleNo": "8600 43018",
+                "supplierName": "TRISCAN",
+                "supplierId": 108,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 7403170,
+                "articleNo": "GWP4227",
+                "supplierName": "GATES-AU",
+                "supplierId": 4812,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "7fe7bdbc5562cc6d556a1b19459080301e564f23.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4812/7fe7bdbc5562cc6d556a1b19459080301e564f23.webp"
+              },
+              {
+                "articleId": 7403170,
+                "articleNo": "GWP4227",
+                "supplierName": "GATES-AU",
+                "supplierId": 4812,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c5ef1a2a9ee17b27433aecabe27e579210cfdf0b.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4812/c5ef1a2a9ee17b27433aecabe27e579210cfdf0b.webp"
+              },
+              {
+                "articleId": 7403170,
+                "articleNo": "GWP4227",
+                "supplierName": "GATES-AU",
+                "supplierId": 4812,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "8337e938132e84a8837400ca5feee066223f87e9.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4812/8337e938132e84a8837400ca5feee066223f87e9.webp"
+              },
+              {
+                "articleId": 8170630,
+                "articleNo": "MMC010005",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9319b9bb5708f2848c3501a84bd30ac17023e39d.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/9319b9bb5708f2848c3501a84bd30ac17023e39d.webp"
+              },
+              {
+                "articleId": 8170630,
+                "articleNo": "MMC010005",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "30bad27b27fcc42a9a2121b2e922222c6e771175.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/30bad27b27fcc42a9a2121b2e922222c6e771175.webp"
+              },
+              {
+                "articleId": 8170630,
+                "articleNo": "MMC010005",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "41fb74f239c5031db904e3f74a5b47ed099267ee.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/41fb74f239c5031db904e3f74a5b47ed099267ee.webp"
+              },
+              {
+                "articleId": 8170630,
+                "articleNo": "MMC010005",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "55b6dbfcb30de00bd52923a56c4fdb38a8f28cff.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/55b6dbfcb30de00bd52923a56c4fdb38a8f28cff.webp"
+              },
+              {
+                "articleId": 8170630,
+                "articleNo": "MMC010005",
+                "supplierName": "MANDO",
+                "supplierId": 4008,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "59a7167713352ac6942c1f0c98b251372c9c9b4c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4008/59a7167713352ac6942c1f0c98b251372c9c9b4c.webp"
+              },
+              {
+                "articleId": 9131359,
+                "articleNo": "SM-WPK033",
+                "supplierName": "SpeedMate",
+                "supplierId": 4348,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 71923797,
+                "articleNo": "BKE901-003",
+                "supplierName": "BTAP",
+                "supplierId": 5486,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b36ad57ddad614793eb1d335c65dea16f20be25e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/5486/b36ad57ddad614793eb1d335c65dea16f20be25e.webp"
+              },
+              {
+                "articleId": 78261391,
+                "articleNo": "WPK-042LV",
+                "supplierName": "AISIN-MEA",
+                "supplierId": 5644,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 80002311,
+                "articleNo": "WG2569594",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 83120048,
+                "articleNo": "WG2500488",
+                "supplierName": "WILMINK GROUP",
+                "supplierId": 4832,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 85221846,
+                "articleNo": "WPK-042V",
+                "supplierName": "AISIN-MEA",
+                "supplierId": 5644,
+                "articleProductName": "Water Pump, engine cooling",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              }
+            ]
+          }

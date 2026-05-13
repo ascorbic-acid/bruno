@@ -1,0 +1,1411 @@
+info:
+  name: Get Articles List
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{base_url}}/articles/list/type-id/1/vehicle-id/19942/category-id/100260/lang-id/4"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/list/type-id/1/vehicle-id/19942/category-id/100260/lang-id/4"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 08:23:11 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: expires
+          value: Thu, 23 Apr 2026 08:23:11 GMT
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: vary
+          value: Accept-Encoding
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19956"
+        - name: x-ratelimit-requests-reset
+          value: "2534101"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 14de3522027f5a3f72b1b956bed5d42a883947a1f03298b345643b0f343685bd
+      body:
+        type: json
+        data: |-
+          {
+            "vehicleId": "19942",
+            "categoryId": "100260",
+            "countArticles": 120,
+            "articles": [
+              {
+                "articleId": 5522538,
+                "articleNo": "A63193",
+                "supplierName": "1A FIRST AUTOMOTIVE",
+                "supplierId": 4814,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "975108278fe2f0e674a0dd0c05fa878ba5be381c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4814/975108278fe2f0e674a0dd0c05fa878ba5be381c.webp"
+              },
+              {
+                "articleId": 6822931,
+                "articleNo": "EST-20-0K-K21",
+                "supplierName": "4X4 ESTANFI",
+                "supplierId": 6372,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "bd0012bd4a3c91ba5588b043c93605226508b457.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6372/bd0012bd4a3c91ba5588b043c93605226508b457.webp"
+              },
+              {
+                "articleId": 75733765,
+                "articleNo": "ALA-1914",
+                "supplierName": "A.L. Group",
+                "supplierId": 7681,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "392d2dd5d904fd1b27c604e6bc36d06f6d32eb24.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7681/392d2dd5d904fd1b27c604e6bc36d06f6d32eb24.webp"
+              },
+              {
+                "articleId": 5844087,
+                "articleNo": "AZMT-41-030-1354",
+                "supplierName": "A.Z. Meisterteile",
+                "supplierId": 5275,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "GIF",
+                "articleMediaFileName": "ec6624ec2b9a9d9967e8eab2d6211891651a90a4.gif",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/5275/ec6624ec2b9a9d9967e8eab2d6211891651a90a4.gif"
+              },
+              {
+                "articleId": 5516864,
+                "articleNo": "A53-0401",
+                "supplierName": "ACKOJA",
+                "supplierId": 4364,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9bd389c06bc5d1fc2469c657b507ba85581bb40e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4364/9bd389c06bc5d1fc2469c657b507ba85581bb40e.webp"
+              },
+              {
+                "articleId": 1399660,
+                "articleNo": "1500240",
+                "supplierName": "AKRON-MALÒ",
+                "supplierId": 317,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "4dd3f2f06205efc274ca4f4e62f24d4658ba706f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/317/4dd3f2f06205efc274ca4f4e62f24d4658ba706f.webp"
+              },
+              {
+                "articleId": 8086620,
+                "articleNo": "MD-8336",
+                "supplierName": "ALCO FILTER",
+                "supplierId": 180,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b2c53667055815d85950d8fcc5d6d8656f7fe341.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/180/b2c53667055815d85950d8fcc5d6d8656f7fe341.webp"
+              },
+              {
+                "articleId": 7446314,
+                "articleNo": "HA-706",
+                "supplierName": "AMC Filter",
+                "supplierId": 146,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6771b89d62ddc9f55b1248a58fe25b66f661cd7f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/146/6771b89d62ddc9f55b1248a58fe25b66f661cd7f.webp"
+              },
+              {
+                "articleId": 10375905,
+                "articleNo": "X1521891",
+                "supplierName": "AP XENERGY",
+                "supplierId": 4975,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c715b1495805bea20e170ac4796c21f63f6f467f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4975/c715b1495805bea20e170ac4796c21f63f6f467f.webp"
+              },
+              {
+                "articleId": 4357715,
+                "articleNo": "70323",
+                "supplierName": "ASAM AUTOMOTIVE",
+                "supplierId": 4576,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6bbf5a51dc47d51b3c72eeb88a29fe36e0c983db.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4576/6bbf5a51dc47d51b3c72eeb88a29fe36e0c983db.webp"
+              },
+              {
+                "articleId": 1806089,
+                "articleNo": "20-0K-K21",
+                "supplierName": "ASHIKA",
+                "supplierId": 257,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "bd0012bd4a3c91ba5588b043c93605226508b457.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/257/bd0012bd4a3c91ba5588b043c93605226508b457.webp"
+              },
+              {
+                "articleId": 10415207,
+                "articleNo": "Y017-10",
+                "supplierName": "ASHUKI by Palidium",
+                "supplierId": 442,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "dc90cf591249f72eb0b5aa271854fa95a9ccd22d.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/442/dc90cf591249f72eb0b5aa271854fa95a9ccd22d.webp"
+              },
+              {
+                "articleId": 12119651,
+                "articleNo": "250052910",
+                "supplierName": "AUTOMEGA",
+                "supplierId": 323,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "21c28e8a6d9eaac05e47fd041c9b684d33259ca6.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/323/21c28e8a6d9eaac05e47fd041c9b684d33259ca6.webp"
+              },
+              {
+                "articleId": 8570234,
+                "articleNo": "PM987",
+                "supplierName": "AVS AUTOPARTS",
+                "supplierId": 4280,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "8ef1fab07741504e6e2f4f671d8f7542d796514e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4280/8ef1fab07741504e6e2f4f671d8f7542d796514e.webp"
+              },
+              {
+                "articleId": 5615454,
+                "articleNo": "ADG02281",
+                "supplierName": "BLUE PRINT",
+                "supplierId": 350,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "666abadc4893050019a0f05f88d86e1728cd16c7.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/350/666abadc4893050019a0f05f88d86e1728cd16c7.webp"
+              },
+              {
+                "articleId": 49647358,
+                "articleNo": "BOL-I010409",
+                "supplierName": "BÖLK",
+                "supplierId": 7673,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "7e5c225b2217b974c9e251323d6163b78d5c379b.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7673/7e5c225b2217b974c9e251323d6163b78d5c379b.webp"
+              },
+              {
+                "articleId": 5994953,
+                "articleNo": "BFA2152",
+                "supplierName": "BORG & BECK",
+                "supplierId": 475,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "8d31fdd21c964f0174797e47f90c4cb7bde504c6.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/475/8d31fdd21c964f0174797e47f90c4cb7bde504c6.webp"
+              },
+              {
+                "articleId": 6925928,
+                "articleNo": "F 026 400 063",
+                "supplierName": "BOSCH",
+                "supplierId": 30,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "5a0004578d0a79c858ea3016cd3b76b9640e4815.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/30/5a0004578d0a79c858ea3016cd3b76b9640e4815.webp"
+              },
+              {
+                "articleId": 6986471,
+                "articleNo": "FA1150",
+                "supplierName": "BREMSI",
+                "supplierId": 4872,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "591c98e806adff46182eabf615ea3b2f64163736.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4872/591c98e806adff46182eabf615ea3b2f64163736.webp"
+              },
+              {
+                "articleId": 36985192,
+                "articleNo": "BSG 40-135-019",
+                "supplierName": "BSG",
+                "supplierId": 4455,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "a404958f0c62d939f958a8326716451d02d7068a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4455/a404958f0c62d939f958a8326716451d02d7068a.webp"
+              },
+              {
+                "articleId": 13906389,
+                "articleNo": "TR2029",
+                "supplierName": "CARVILLE RACING",
+                "supplierId": 5596,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b1e33202d00fc8071d61fcfda2cdee5e2d985cd6.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/5596/b1e33202d00fc8071d61fcfda2cdee5e2d985cd6.webp"
+              },
+              {
+                "articleId": 83875265,
+                "articleNo": "CA0041",
+                "supplierName": "Castrol Filters",
+                "supplierId": 7736,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "85ebaa2d5424203d30e16ff1decff7a10e17626f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7736/85ebaa2d5424203d30e16ff1decff7a10e17626f.webp"
+              },
+              {
+                "articleId": 6225676,
+                "articleNo": "CAF100891P",
+                "supplierName": "CHAMPION",
+                "supplierId": 43,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "fdc60067b6c853616a23f9f33c53202be48eb677.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/43/fdc60067b6c853616a23f9f33c53202be48eb677.webp"
+              },
+              {
+                "articleId": 6330588,
+                "articleNo": "CKI12268",
+                "supplierName": "COMLINE",
+                "supplierId": 421,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b26868958d747ee9c2c6ac8a22ad6c75b0792ee3.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/421/b26868958d747ee9c2c6ac8a22ad6c75b0792ee3.webp"
+              },
+              {
+                "articleId": 2389532,
+                "articleNo": "28.0002-0101.2",
+                "supplierName": "CONTINENTAL",
+                "supplierId": 4434,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "09c5ce2696fa666757ba38a2faf28bfab78eb6ed.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4434/09c5ce2696fa666757ba38a2faf28bfab78eb6ed.webp"
+              },
+              {
+                "articleId": 8458895,
+                "articleNo": "PA7570",
+                "supplierName": "CoopersFiaam",
+                "supplierId": 437,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c086ec503792cbf6486868121f06a05267dc077c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/437/c086ec503792cbf6486868121f06a05267dc077c.webp"
+              },
+              {
+                "articleId": 5896213,
+                "articleNo": "B13CR0077",
+                "supplierName": "CWORKS",
+                "supplierId": 6476,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "ffac47bec96170bdfe5b71bbca1fbd52b45cc0cc.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6476/ffac47bec96170bdfe5b71bbca1fbd52b45cc0cc.webp"
+              },
+              {
+                "articleId": 5896328,
+                "articleNo": "B13MR0116",
+                "supplierName": "CWORKS",
+                "supplierId": 6476,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "dcdaf1f1c6a8baf951103a884f6d308b3b407773.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6476/dcdaf1f1c6a8baf951103a884f6d308b3b407773.webp"
+              },
+              {
+                "articleId": 5895693,
+                "articleNo": "B130G0104",
+                "supplierName": "CWORKS",
+                "supplierId": 6476,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "84cb70d3c05fba7d01ab35af15f2ea3c7b1f8ef2.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6476/84cb70d3c05fba7d01ab35af15f2ea3c7b1f8ef2.webp"
+              },
+              {
+                "articleId": 6602208,
+                "articleNo": "DFA1300",
+                "supplierName": "DACO Germany",
+                "supplierId": 6479,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "327f9e243c309a368a27de8a287660d6ed7d7e8a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6479/327f9e243c309a368a27de8a287660d6ed7d7e8a.webp"
+              },
+              {
+                "articleId": 22513336,
+                "articleNo": "A511",
+                "supplierName": "DAVID VASCO",
+                "supplierId": 7368,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "4f72701605166f62b988925a69b38cba00af827e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7368/4f72701605166f62b988925a69b38cba00af827e.webp"
+              },
+              {
+                "articleId": 5482491,
+                "articleNo": "A140320",
+                "supplierName": "DENCKERMANN",
+                "supplierId": 186,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9d258c0bdab3c977fb36dde91ab0472e42b51a35.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/186/9d258c0bdab3c977fb36dde91ab0472e42b51a35.webp"
+              },
+              {
+                "articleId": 6520705,
+                "articleNo": "DA2780",
+                "supplierName": "DIAMAX",
+                "supplierId": 4396,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "448894d7ca26c7e93fd9112f3904a89e6784162c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4396/448894d7ca26c7e93fd9112f3904a89e6784162c.webp"
+              },
+              {
+                "articleId": 6986905,
+                "articleNo": "FA1519",
+                "supplierName": "DJ PARTS",
+                "supplierId": 4519,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "BMP",
+                "articleMediaFileName": "b41c244ea22f78cf0ca63b3b30341b3fcdf8e174.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4519/b41c244ea22f78cf0ca63b3b30341b3fcdf8e174.webp"
+              },
+              {
+                "articleId": 6630694,
+                "articleNo": "DP1110.10.0162",
+                "supplierName": "Dr!ve+",
+                "supplierId": 4948,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "75d27cbb08c92c7b4159329058e6486834a474a4.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4948/75d27cbb08c92c7b4159329058e6486834a474a4.webp"
+              },
+              {
+                "articleId": 6528225,
+                "articleNo": "DAF2752",
+                "supplierName": "DYNAMATRIX",
+                "supplierId": 4318,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "e426aac0ffebffbe5ee50be7b6a5cfce6aed6158.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4318/e426aac0ffebffbe5ee50be7b6a5cfce6aed6158.webp"
+              },
+              {
+                "articleId": 1495532,
+                "articleNo": "1613721180",
+                "supplierName": "EUROREPAR",
+                "supplierId": 4391,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "1695cfd202bb976594d55ffcc4860d38a5c72cf2.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4391/1695cfd202bb976594d55ffcc4860d38a5c72cf2.webp"
+              },
+              {
+                "articleId": 30110476,
+                "articleNo": "FFA1087",
+                "supplierName": "Fahren",
+                "supplierId": 7097,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "52140f5ab0adb97afcf7ad3faeae96d1d74208e2.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7097/52140f5ab0adb97afcf7ad3faeae96d1d74208e2.webp"
+              },
+              {
+                "articleId": 14693380,
+                "articleNo": "184100",
+                "supplierName": "FEBI BILSTEIN",
+                "supplierId": 101,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6415ea0e19b434b44b4c37067aed3c7f6638215f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/101/6415ea0e19b434b44b4c37067aed3c7f6638215f.webp"
+              },
+              {
+                "articleId": 6992157,
+                "articleNo": "FAI116",
+                "supplierName": "FENOX",
+                "supplierId": 271,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "0b6d18c6b96265118d915198437b20158acf69d3.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/271/0b6d18c6b96265118d915198437b20158acf69d3.webp"
+              },
+              {
+                "articleId": 6983726,
+                "articleNo": "FA-384",
+                "supplierName": "FI.BA",
+                "supplierId": 4838,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "7079a2d013cb1437676568bc564323fe3edcd432.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4838/7079a2d013cb1437676568bc564323fe3edcd432.webp"
+              },
+              {
+                "articleId": 5726355,
+                "articleNo": "AP 177/7",
+                "supplierName": "FILTRON",
+                "supplierId": 256,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "ba3198e5162d2554f3fdfc302a5a0fe514c3bc84.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/256/ba3198e5162d2554f3fdfc302a5a0fe514c3bc84.webp"
+              },
+              {
+                "articleId": 6206302,
+                "articleNo": "CA10470",
+                "supplierName": "FRAM",
+                "supplierId": 59,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "BMP",
+                "articleMediaFileName": "fd8b0edb0bd2856c7ce16644c67fa02982907f27.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/59/fd8b0edb0bd2856c7ce16644c67fa02982907f27.webp"
+              },
+              {
+                "articleId": 5750976,
+                "articleNo": "AR33.102",
+                "supplierName": "FRIGAIR",
+                "supplierId": 313,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "eccb07fa7cf7e6e610fbacc5f179d513b0ff871a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/313/eccb07fa7cf7e6e610fbacc5f179d513b0ff871a.webp"
+              },
+              {
+                "articleId": 2870957,
+                "articleNo": "347 108",
+                "supplierName": "HART",
+                "supplierId": 5251,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "74f34bb2c6354bd56e842ca96e427b45c3974bcb.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/5251/74f34bb2c6354bd56e842ca96e427b45c3974bcb.webp"
+              },
+              {
+                "articleId": 6698447,
+                "articleNo": "E1038L",
+                "supplierName": "HENGST FILTER",
+                "supplierId": 81,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "0d3ac471104c452cd65be76ba404dab4d027abe5.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/81/0d3ac471104c452cd65be76ba404dab4d027abe5.webp"
+              },
+              {
+                "articleId": 7581325,
+                "articleNo": "J1320323",
+                "supplierName": "HERTH+BUSS JAKOPARTS",
+                "supplierId": 55,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "df22e08ba3dc3c3ce6c0c1243a82893b1d7afc94.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/55/df22e08ba3dc3c3ce6c0c1243a82893b1d7afc94.webp"
+              },
+              {
+                "articleId": 1666974,
+                "articleNo": "18386",
+                "supplierName": "HOFFER",
+                "supplierId": 341,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c18177eb8f65d2661a4a56b210f7f36f3b94db4c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/341/c18177eb8f65d2661a4a56b210f7f36f3b94db4c.webp"
+              },
+              {
+                "articleId": 1148356,
+                "articleNo": "121-21100",
+                "supplierName": "IAP QUALITY PARTS",
+                "supplierId": 6359,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "514af51bf9b51573f942c421e4ae00c27ef6da03.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6359/514af51bf9b51573f942c421e4ae00c27ef6da03.webp"
+              },
+              {
+                "articleId": 1148357,
+                "articleNo": "121-21100G",
+                "supplierName": "IAP QUALITY PARTS",
+                "supplierId": 6359,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "11646fabbbf60bc5380b114ce3c3c76777e60156.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6359/11646fabbbf60bc5380b114ce3c3c76777e60156.webp"
+              },
+              {
+                "articleId": 17747082,
+                "articleNo": "IB771014",
+                "supplierName": "IBERIS",
+                "supplierId": 6269,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "a0fbca5beac3328cd5b4761a0370b3a661bf91b3.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6269/a0fbca5beac3328cd5b4761a0370b3a661bf91b3.webp"
+              },
+              {
+                "articleId": 6984879,
+                "articleNo": "FA-K21S",
+                "supplierName": "JAPANPARTS",
+                "supplierId": 156,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "f628545460b832711254f6cec4164c815aff1d98.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/156/f628545460b832711254f6cec4164c815aff1d98.webp"
+              },
+              {
+                "articleId": 1913562,
+                "articleNo": "20K21",
+                "supplierName": "JAPKO",
+                "supplierId": 481,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "502eb99b8eb1cf3c563dbe7b47840abf3436d7c2.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/481/502eb99b8eb1cf3c563dbe7b47840abf3436d7c2.webp"
+              },
+              {
+                "articleId": 83251165,
+                "articleNo": "MAF-3K21",
+                "supplierName": "JAPOCAT",
+                "supplierId": 7395,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "05844b8c385d5239ae778042cf9cc924b83f9576.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7395/05844b8c385d5239ae778042cf9cc924b83f9576.webp"
+              },
+              {
+                "articleId": 5900845,
+                "articleNo": "B20332PR",
+                "supplierName": "JC PREMIUM",
+                "supplierId": 4689,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "67e6fde1f62552884b0c68bacd45a4d4a570c6da.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4689/67e6fde1f62552884b0c68bacd45a4d4a570c6da.webp"
+              },
+              {
+                "articleId": 1912655,
+                "articleNo": "20F0324-JPN",
+                "supplierName": "JPN",
+                "supplierId": 6985,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "65e812736cca30fcfd8050ce14fa031e7333378a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6985/65e812736cca30fcfd8050ce14fa031e7333378a.webp"
+              },
+              {
+                "articleId": 18540580,
+                "articleNo": "33-2380",
+                "supplierName": "K&N Filters",
+                "supplierId": 305,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "4a6af1c424fb75d7cb64525344594bd1df62f8d8.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/305/4a6af1c424fb75d7cb64525344594bd1df62f8d8.webp"
+              },
+              {
+                "articleId": 5474106,
+                "articleNo": "A10202",
+                "supplierName": "KAISHIN",
+                "supplierId": 4461,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "d4331a13c0b6e8920661cd94b007eabe99df8972.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4461/d4331a13c0b6e8920661cd94b007eabe99df8972.webp"
+              },
+              {
+                "articleId": 6960342,
+                "articleNo": "F213001",
+                "supplierName": "KAMOKA",
+                "supplierId": 185,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "fc9abde05aff35ba4a9941d220755064eb15da6e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/185/fc9abde05aff35ba4a9941d220755064eb15da6e.webp"
+              },
+              {
+                "articleId": 7446315,
+                "articleNo": "HA-706",
+                "supplierName": "KAVO PARTS",
+                "supplierId": 201,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6771b89d62ddc9f55b1248a58fe25b66f661cd7f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/201/6771b89d62ddc9f55b1248a58fe25b66f661cd7f.webp"
+              },
+              {
+                "articleId": 7964361,
+                "articleNo": "LX 2752",
+                "supplierName": "KNECHT",
+                "supplierId": 34,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "eb26f9568f2f237decda8ccee5f381445043f2ae.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/34/eb26f9568f2f237decda8ccee5f381445043f2ae.webp"
+              },
+              {
+                "articleId": 3541644,
+                "articleNo": "50014505",
+                "supplierName": "KOLBENSCHMIDT",
+                "supplierId": 432,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "0326c24a1bb5194a4564c90232cce5a33045bb71.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/432/0326c24a1bb5194a4564c90232cce5a33045bb71.webp"
+              },
+              {
+                "articleId": 12636244,
+                "articleNo": "LFAF159",
+                "supplierName": "LUCAS",
+                "supplierId": 4501,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "BMP",
+                "articleMediaFileName": "53a6596354e4aaf4e237bc6e52784d5c853b62d0.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4501/53a6596354e4aaf4e237bc6e52784d5c853b62d0.webp"
+              },
+              {
+                "articleId": 7891797,
+                "articleNo": "LFAF159",
+                "supplierName": "LUCAS FILTERS",
+                "supplierId": 4973,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "BMP",
+                "articleMediaFileName": "53a6596354e4aaf4e237bc6e52784d5c853b62d0.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4973/53a6596354e4aaf4e237bc6e52784d5c853b62d0.webp"
+              },
+              {
+                "articleId": 7869076,
+                "articleNo": "LA-1446",
+                "supplierName": "LYNXAUTO",
+                "supplierId": 4600,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "PNG",
+                "articleMediaFileName": "77ee5acef949c0a6136371d467807e56b1ddc052.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4600/77ee5acef949c0a6136371d467807e56b1ddc052.webp"
+              },
+              {
+                "articleId": 1432896,
+                "articleNo": "153071760242",
+                "supplierName": "MAGNETI MARELLI",
+                "supplierId": 95,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c8bb7130fcaacfcae34d3d4873aa7f5afb7e6182.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/95/c8bb7130fcaacfcae34d3d4873aa7f5afb7e6182.webp"
+              },
+              {
+                "articleId": 1446125,
+                "articleNo": "154703911500",
+                "supplierName": "MAGNETI MARELLI",
+                "supplierId": 95,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "19e8babcbaf6c976a8b37ee034d0f60083179f27.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/95/19e8babcbaf6c976a8b37ee034d0f60083179f27.webp"
+              },
+              {
+                "articleId": 7964362,
+                "articleNo": "LX 2752",
+                "supplierName": "MAHLE",
+                "supplierId": 287,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "eb26f9568f2f237decda8ccee5f381445043f2ae.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/287/eb26f9568f2f237decda8ccee5f381445043f2ae.webp"
+              },
+              {
+                "articleId": 6159438,
+                "articleNo": "C 2029",
+                "supplierName": "MANN-FILTER",
+                "supplierId": 4,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "5e27f118885fa0253374358b3585240c6c9a53af.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4/5e27f118885fa0253374358b3585240c6c9a53af.webp"
+              },
+              {
+                "articleId": 4023490,
+                "articleNo": "60261",
+                "supplierName": "MAPCO",
+                "supplierId": 133,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "df5edb6d59dc7c797f64ede6eb2f4b79b45c1d11.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/133/df5edb6d59dc7c797f64ede6eb2f4b79b45c1d11.webp"
+              },
+              {
+                "articleId": 1862624,
+                "articleNo": "2029-LF-PCS-MS",
+                "supplierName": "MASTER-SPORT GERMANY",
+                "supplierId": 358,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "ce69ba34e3c736c59f3d017bf147bc270df35197.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/358/ce69ba34e3c736c59f3d017bf147bc270df35197.webp"
+              },
+              {
+                "articleId": 2307367,
+                "articleNo": "26-0564",
+                "supplierName": "MAXGEAR",
+                "supplierId": 403,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "8c567de63affd3ec698eb013bce9c27852e959cd.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/403/8c567de63affd3ec698eb013bce9c27852e959cd.webp"
+              },
+              {
+                "articleId": 8026666,
+                "articleNo": "MAF-3K21",
+                "supplierName": "MDR",
+                "supplierId": 4773,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b4d75d723afa367d269ed90cf1150f8d654fc0d8.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4773/b4d75d723afa367d269ed90cf1150f8d654fc0d8.webp"
+              },
+              {
+                "articleId": 1666971,
+                "articleNo": "18386",
+                "supplierName": "MEAT & DORIA",
+                "supplierId": 244,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "3fd8661db93a35cc2c76cc35a78c4ee2b5ccb372.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/244/3fd8661db93a35cc2c76cc35a78c4ee2b5ccb372.webp"
+              },
+              {
+                "articleId": 6775554,
+                "articleNo": "ELP9268",
+                "supplierName": "MECAFILTER",
+                "supplierId": 218,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "BMP",
+                "articleMediaFileName": "53a6596354e4aaf4e237bc6e52784d5c853b62d0.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/218/53a6596354e4aaf4e237bc6e52784d5c853b62d0.webp"
+              },
+              {
+                "articleId": 2385433,
+                "articleNo": "28-12 321 0010",
+                "supplierName": "MEYLE",
+                "supplierId": 144,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "03fe15ab325b1e4e3d3855d7bd5cb4a1196a2616.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/144/03fe15ab325b1e4e3d3855d7bd5cb4a1196a2616.webp"
+              },
+              {
+                "articleId": 7706493,
+                "articleNo": "K 7000",
+                "supplierName": "MFILTER",
+                "supplierId": 462,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "303ab575813c0ac61af8b391aa2a8bd91e6063ef.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/462/303ab575813c0ac61af8b391aa2a8bd91e6063ef.webp"
+              },
+              {
+                "articleId": 6989292,
+                "articleNo": "FA3182",
+                "supplierName": "MGA",
+                "supplierId": 249,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "11614e36240889fa001a03bb12e0aa6eeb2231c9.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/249/11614e36240889fa001a03bb12e0aa6eeb2231c9.webp"
+              },
+              {
+                "articleId": 5660756,
+                "articleNo": "AFAI101",
+                "supplierName": "MILES",
+                "supplierId": 6495,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9a2877e12a195384190246a809105f5cad9dff4a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6495/9a2877e12a195384190246a809105f5cad9dff4a.webp"
+              },
+              {
+                "articleId": 8153541,
+                "articleNo": "MK-30684",
+                "supplierName": "MILLARD FILTERS",
+                "supplierId": 4009,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "330e04301ff9936d0b1733ab86d5aad9dd31e0e3.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4009/330e04301ff9936d0b1733ab86d5aad9dd31e0e3.webp"
+              },
+              {
+                "articleId": 8399630,
+                "articleNo": "P456",
+                "supplierName": "MISFAT",
+                "supplierId": 4470,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "BMP",
+                "articleMediaFileName": "53a6596354e4aaf4e237bc6e52784d5c853b62d0.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4470/53a6596354e4aaf4e237bc6e52784d5c853b62d0.webp"
+              },
+              {
+                "articleId": 9586726,
+                "articleNo": "VFA1218",
+                "supplierName": "MOTAQUIP",
+                "supplierId": 4564,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c68f4d70d31271afe74a5610384fea4f76753658.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4564/c68f4d70d31271afe74a5610384fea4f76753658.webp"
+              },
+              {
+                "articleId": 1157441,
+                "articleNo": "12138393",
+                "supplierName": "MTR",
+                "supplierId": 6896,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "81f4f436cf49f8c0b3da051ba9ab7a3d60bc9e98.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6896/81f4f436cf49f8c0b3da051ba9ab7a3d60bc9e98.webp"
+              },
+              {
+                "articleId": 8454976,
+                "articleNo": "PA3193",
+                "supplierName": "MULLER FILTER",
+                "supplierId": 490,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9cd1232b879880000cf7a2e2de5cfb86e2982784.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/490/9cd1232b879880000cf7a2e2de5cfb86e2982784.webp"
+              },
+              {
+                "articleId": 8278532,
+                "articleNo": "NFA1167",
+                "supplierName": "NAPA",
+                "supplierId": 6473,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "5478b7c5c416e0cb264fe7acca500221418cb21d.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6473/5478b7c5c416e0cb264fe7acca500221418cb21d.webp"
+              },
+              {
+                "articleId": 7581326,
+                "articleNo": "J1320323",
+                "supplierName": "NIPPARTS",
+                "supplierId": 248,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "20035b722b6866c56b56d75195c3f2aeddd77062.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/248/20035b722b6866c56b56d75195c3f2aeddd77062.webp"
+              },
+              {
+                "articleId": 7425490,
+                "articleNo": "H132I34",
+                "supplierName": "NPS",
+                "supplierId": 440,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "d4d42a7c631ee332a3f9d1e0bafa294dfa9aace0.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/440/d4d42a7c631ee332a3f9d1e0bafa294dfa9aace0.webp"
+              },
+              {
+                "articleId": 1966261,
+                "articleNo": "2133085",
+                "supplierName": "Omnicraft",
+                "supplierId": 4380,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "5a95678d5fd304ca6bdd8d64257580b278cd2385.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4380/5a95678d5fd304ca6bdd8d64257580b278cd2385.webp"
+              },
+              {
+                "articleId": 6728396,
+                "articleNo": "EAF3304.10",
+                "supplierName": "OPEN PARTS",
+                "supplierId": 378,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b90e51a8e9eb85d6d7b7ad8b19c8d7a22bdaeaef.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/378/b90e51a8e9eb85d6d7b7ad8b19c8d7a22bdaeaef.webp"
+              },
+              {
+                "articleId": 8332348,
+                "articleNo": "OP-FAF10211",
+                "supplierName": "OPTIMAL",
+                "supplierId": 129,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "9adce6560354569d4549762edabd59858f14746d.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/129/9adce6560354569d4549762edabd59858f14746d.webp"
+              },
+              {
+                "articleId": 1507225,
+                "articleNo": "16235",
+                "supplierName": "OSSCA",
+                "supplierId": 4683,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "57fab77cdfd4898fb3d87985f7c136872b3bddcf.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4683/57fab77cdfd4898fb3d87985f7c136872b3bddcf.webp"
+              },
+              {
+                "articleId": 7629754,
+                "articleNo": "JAPFA-K21S",
+                "supplierName": "PEMEBLA",
+                "supplierId": 4652,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "8ec3521126ff0f60667b077b5cc993b7847b4874.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4652/8ec3521126ff0f60667b077b5cc993b7847b4874.webp"
+              },
+              {
+                "articleId": 16617345,
+                "articleNo": "PP1816",
+                "supplierName": "PIPERCROSS",
+                "supplierId": 5608,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "f65a419cefc0fb4c3153185557590741088920bc.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/5608/f65a419cefc0fb4c3153185557590741088920bc.webp"
+              },
+              {
+                "articleId": 2495157,
+                "articleNo": "2F0030",
+                "supplierName": "ProfiPower",
+                "supplierId": 6983,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "2f05d1ba23cf6aa515cf6ce5b35006b256bfdbd8.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6983/2f05d1ba23cf6aa515cf6ce5b35006b256bfdbd8.webp"
+              },
+              {
+                "articleId": 1419642,
+                "articleNo": "1512-2621",
+                "supplierName": "PROFIT",
+                "supplierId": 4686,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "a8591dbfb4bd7a9b819b95a0aec1fd08862ee8f1.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4686/a8591dbfb4bd7a9b819b95a0aec1fd08862ee8f1.webp"
+              },
+              {
+                "articleId": 5480553,
+                "articleNo": "A1302",
+                "supplierName": "PURFLUX",
+                "supplierId": 38,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "cb2d8b87689cd951aa881faad96d5a70ed8e7988.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/38/cb2d8b87689cd951aa881faad96d5a70ed8e7988.webp"
+              },
+              {
+                "articleId": 47500195,
+                "articleNo": "WA53226",
+                "supplierName": "PZL Filters",
+                "supplierId": 4848,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6f2ea907af57a89851aa194ff1a265121ac0b457.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4848/6f2ea907af57a89851aa194ff1a265121ac0b457.webp"
+              },
+              {
+                "articleId": 8671951,
+                "articleNo": "QFA0517",
+                "supplierName": "QUINTON HAZELL",
+                "supplierId": 57,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "ef537e894b489f388602273968087b645abc8475.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/57/ef537e894b489f388602273968087b645abc8475.webp"
+              },
+              {
+                "articleId": 2975830,
+                "articleNo": "36KI054",
+                "supplierName": "RED-LINE",
+                "supplierId": 4869,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "23e8d7fe4647be76dd7d2c1ae347fb0d5b307db6.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4869/23e8d7fe4647be76dd7d2c1ae347fb0d5b307db6.webp"
+              },
+              {
+                "articleId": 5067108,
+                "articleNo": "8A0042",
+                "supplierName": "RIDEX",
+                "supplierId": 6358,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "59f07b7356e1a63822e96cf49416ee999b89f88f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6358/59f07b7356e1a63822e96cf49416ee999b89f88f.webp"
+              },
+              {
+                "articleId": 5485470,
+                "articleNo": "A1561",
+                "supplierName": "RYCO",
+                "supplierId": 4733,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "71001b481dedc34b8d07b8cce5058d0c48400d5f.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4733/71001b481dedc34b8d07b8cce5058d0c48400d5f.webp"
+              },
+              {
+                "articleId": 5421355,
+                "articleNo": "A-2847",
+                "supplierName": "SAKURA Automotive",
+                "supplierId": 4630,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "f01b47d7fc93a928ebb426e3e627769125ca8fa8.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4630/f01b47d7fc93a928ebb426e3e627769125ca8fa8.webp"
+              },
+              {
+                "articleId": 6363534,
+                "articleNo": "CP 0087",
+                "supplierName": "SAMPIYON FILTER",
+                "supplierId": 4263,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "fc5d9bf46901bec2c5b2e93956a2834bc7c5eccd.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4263/fc5d9bf46901bec2c5b2e93956a2834bc7c5eccd.webp"
+              },
+              {
+                "articleId": 8974141,
+                "articleNo": "SB 2174",
+                "supplierName": "SCT - MANNOL",
+                "supplierId": 225,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "3ca1468a7d1862dfde2d325d00195e3f4735b9ef.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/225/3ca1468a7d1862dfde2d325d00195e3f4735b9ef.webp"
+              },
+              {
+                "articleId": 8912060,
+                "articleNo": "S 0622 A",
+                "supplierName": "SOFIMA",
+                "supplierId": 142,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b343011b85b4bb342dec5082faf3847b5267d0dd.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/142/b343011b85b4bb342dec5082faf3847b5267d0dd.webp"
+              },
+              {
+                "articleId": 9123624,
+                "articleNo": "SM-AFH037",
+                "supplierName": "SpeedMate",
+                "supplierId": 4348,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "a9f0530d7979390cfd43bf6e034b2b97f92b94c4.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4348/a9f0530d7979390cfd43bf6e034b2b97f92b94c4.webp"
+              },
+              {
+                "articleId": 20593505,
+                "articleNo": "S11-4164",
+                "supplierName": "SRLine",
+                "supplierId": 5258,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "92979286ca365ddfffea4d032c9d062699c3b07e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/5258/92979286ca365ddfffea4d032c9d062699c3b07e.webp"
+              },
+              {
+                "articleId": 9054174,
+                "articleNo": "SKAF-0060041",
+                "supplierName": "Stark",
+                "supplierId": 6357,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "5ebd25e9d7e9f6cb0fa8df22799bf733588f2c08.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6357/5ebd25e9d7e9f6cb0fa8df22799bf733588f2c08.webp"
+              },
+              {
+                "articleId": 9025052,
+                "articleNo": "SF VF7870",
+                "supplierName": "STARLINE",
+                "supplierId": 4675,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "9197aa01260d5181a44ab29808647c4cd0377adb.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4675/9197aa01260d5181a44ab29808647c4cd0377adb.webp"
+              },
+              {
+                "articleId": 4379685,
+                "articleNo": "71-01067-SX",
+                "supplierName": "STELLOX",
+                "supplierId": 4595,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "1e3b1a70e370b7bdece6ac15a61f38e6c15632e6.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4595/1e3b1a70e370b7bdece6ac15a61f38e6c15632e6.webp"
+              },
+              {
+                "articleId": 5644473,
+                "articleNo": "AE42570",
+                "supplierName": "STEP FILTERS",
+                "supplierId": 6395,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "2de1d7f20e3d2f4653fcdc0238dd80aa27b9e4eb.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6395/2de1d7f20e3d2f4653fcdc0238dd80aa27b9e4eb.webp"
+              },
+              {
+                "articleId": 76293874,
+                "articleNo": "TBD1126",
+                "supplierName": "TATSUMI",
+                "supplierId": 7401,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "67a66efa5980217675ef0a4c7d7a9cb457b1dfae.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7401/67a66efa5980217675ef0a4c7d7a9cb457b1dfae.webp"
+              },
+              {
+                "articleId": 5750363,
+                "articleNo": "AR2029PMJ",
+                "supplierName": "TECNECO FILTERS",
+                "supplierId": 4011,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "0265658226ce3161ba24e14435c5c34918b668f6.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4011/0265658226ce3161ba24e14435c5c34918b668f6.webp"
+              },
+              {
+                "articleId": 4769872,
+                "articleNo": "820 117",
+                "supplierName": "TOPRAN",
+                "supplierId": 301,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "487af3d3aae92215cdb3fd2aa342d878cd49b239.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/301/487af3d3aae92215cdb3fd2aa342d878cd49b239.webp"
+              },
+              {
+                "articleId": 2540058,
+                "articleNo": "30.454.00",
+                "supplierName": "UFI",
+                "supplierId": 137,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "8ad74b45bb8e3430dc878e6a7e056500ae91445d.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/137/8ad74b45bb8e3430dc878e6a7e056500ae91445d.webp"
+              },
+              {
+                "articleId": 3934027,
+                "articleNo": "585200",
+                "supplierName": "VALEO",
+                "supplierId": 21,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "33a2f6059ac28b5f63f823f151f8b9f6ebed7241.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/21/33a2f6059ac28b5f63f823f151f8b9f6ebed7241.webp"
+              },
+              {
+                "articleId": 64543376,
+                "articleNo": "VOL-68109",
+                "supplierName": "VOLLER FILTERS",
+                "supplierId": 7745,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "04489f1faf7af9b371959ad80d3b43fd6d490461.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/7745/04489f1faf7af9b371959ad80d3b43fd6d490461.webp"
+              },
+              {
+                "articleId": 9682131,
+                "articleNo": "WA9581",
+                "supplierName": "WIX FILTERS",
+                "supplierId": 324,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "0c478f470ecf25a067ef4511bec044b7d08e5508.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/324/0c478f470ecf25a067ef4511bec044b7d08e5508.webp"
+              },
+              {
+                "articleId": 7890066,
+                "articleNo": "LF-1166",
+                "supplierName": "ZEKKERT",
+                "supplierId": 4894,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "4cacd621d7edb1f4d88261e98d8090f684ae390c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4894/4cacd621d7edb1f4d88261e98d8090f684ae390c.webp"
+              },
+              {
+                "articleId": 15751238,
+                "articleNo": "Z32727",
+                "supplierName": "ZentParts",
+                "supplierId": 5437,
+                "articleProductName": "Air Filter",
+                "productId": 8,
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "735e60d2359b5e009053fb9519afe85e01ad4471.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/5437/735e60d2359b5e009053fb9519afe85e01ad4471.webp"
+              }
+            ]
+          }

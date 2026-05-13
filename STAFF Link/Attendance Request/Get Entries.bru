@@ -1,0 +1,44 @@
+meta {
+  name: Get Entries
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{BASE_API}}.home_features.attendance_req.attendance_req.get_entries
+  body: json
+  auth: inherit
+}
+
+headers {
+  Cache-Control: no-cache
+  Postman-Token: <calculated when request is sent>
+  Content-Type: application/json
+  Content-Length: <calculated when request is sent>
+  Host: <calculated when request is sent>
+  User-Agent: PostmanRuntime/7.39.1
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Connection: keep-alive
+  Authorization: {{auth_token}}
+}
+
+body:json {
+  {
+      "json_data": {
+          "filters": {
+              "page": 1,
+              "page_size": 20,
+              "name": "",
+              "type": "",
+              "read": "1",
+              "slm_starred": "1",
+              "term": ""
+          }
+      }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

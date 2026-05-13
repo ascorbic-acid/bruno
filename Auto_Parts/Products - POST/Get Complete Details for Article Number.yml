@@ -1,0 +1,246 @@
+info:
+  name: Get Complete Details for Article Number
+  type: http
+  seq: 10
+
+http:
+  method: POST
+  url: "{{base_url}}/articles/article-number-details"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  body:
+    type: form-urlencoded
+    data:
+      - name: langId
+        value: "4"
+      - name: countryFilterId
+        value: "63"
+      - name: articleNo
+        value: "1580174"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/article-number-details"
+      method: POST
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      body:
+        type: form-urlencoded
+        data:
+          - name: langId
+            value: "4"
+          - name: countryFilterId
+            value: "63"
+          - name: articleNo
+            value: OE 650/1
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 07:13:32 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: expires
+          value: Thu, 23 Apr 2026 07:13:32 GMT
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: vary
+          value: Accept-Encoding
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19985"
+        - name: x-ratelimit-requests-reset
+          value: "2538280"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 9455e6f5ac17c06f12db5428e01b9ce9e7c2df64b33553ff2ea711d0ceb2b41b
+      body:
+        type: json
+        data: |-
+          {
+            "articleNo": "OE 650/1",
+            "countArticles": 1,
+            "articles": [
+              {
+                "articleId": 8311128,
+                "articleNo": "OE 650/1",
+                "articleProductName": "Oil Filter",
+                "supplierName": "FILTRON",
+                "supplierId": 256,
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "fb00908a96586eac70e7941e6b9241955d707291.webp",
+                "articleInfo": {
+                  "articleId": 8311128,
+                  "articleNo": "OE 650/1",
+                  "supplierId": 256,
+                  "supplierName": "FILTRON",
+                  "isAccessory": 0,
+                  "articleProductName": "Oil Filter"
+                },
+                "allSpecifications": [
+                  {
+                    "criteriaName": "Height [mm]",
+                    "criteriaValue": "141"
+                  },
+                  {
+                    "criteriaName": "Inner Diameter [mm]",
+                    "criteriaValue": "16"
+                  },
+                  {
+                    "criteriaName": "Outer Diameter [mm]",
+                    "criteriaValue": "71"
+                  },
+                  {
+                    "criteriaName": "Filter type",
+                    "criteriaValue": "9"
+                  },
+                  {
+                    "criteriaName": "Inner Diameter 1 [mm]",
+                    "criteriaValue": "29"
+                  }
+                ],
+                "eanNo": {
+                  "eanNumbers": "5904608026507"
+                },
+                "oemNo": [
+                  {
+                    "oemBrand": "STILL",
+                    "oemDisplayNo": "0 172 777"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "045 115 466"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "045 115 466 A"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "045 115 466 B"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "045 115 466 C"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "045 118 466"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "070 115 562"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "071 115 466"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "071 115 562"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "071 115 562 A"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "071 115 562 B"
+                  },
+                  {
+                    "oemBrand": "VAG",
+                    "oemDisplayNo": "071 115 562 C"
+                  },
+                  {
+                    "oemBrand": "FORD",
+                    "oemDisplayNo": "1118 184"
+                  },
+                  {
+                    "oemBrand": "FORD",
+                    "oemDisplayNo": "1250 679"
+                  },
+                  {
+                    "oemBrand": "MERCURY",
+                    "oemDisplayNo": "35-8M0067393"
+                  },
+                  {
+                    "oemBrand": "JUNGHEINRICH",
+                    "oemDisplayNo": "510 9147 5"
+                  },
+                  {
+                    "oemBrand": "CHRYSLER",
+                    "oemDisplayNo": "68001297AA"
+                  },
+                  {
+                    "oemBrand": "FIAT",
+                    "oemDisplayNo": "K68001297AA"
+                  },
+                  {
+                    "oemBrand": "MITSUBISHI",
+                    "oemDisplayNo": "MN 980125"
+                  },
+                  {
+                    "oemBrand": "MITSUBISHI",
+                    "oemDisplayNo": "MN 980408"
+                  },
+                  {
+                    "oemBrand": "MITSUBISHI",
+                    "oemDisplayNo": "MZ 690902"
+                  },
+                  {
+                    "oemBrand": "MITSUBISHI",
+                    "oemDisplayNo": "TS 200008"
+                  },
+                  {
+                    "oemBrand": "LINDE",
+                    "oemDisplayNo": "VW071115562C"
+                  }
+                ],
+                "compatibleCars": null,
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/256/fb00908a96586eac70e7941e6b9241955d707291.webp"
+              }
+            ]
+          }

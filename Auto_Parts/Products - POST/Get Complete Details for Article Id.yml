@@ -1,0 +1,345 @@
+info:
+  name: Get Complete Details for Article Id
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{base_url}}/articles/article-id-complete-details"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  body:
+    type: form-urlencoded
+    data:
+      - name: langId
+        value: "4"
+      - name: typeId
+        value: "1"
+      - name: countryFilterId
+        value: "63"
+      - name: articleId
+        value: "1089870"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/article-id-complete-details"
+      method: POST
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      body:
+        type: form-urlencoded
+        data:
+          - name: langId
+            value: "4"
+          - name: typeId
+            value: "1"
+          - name: countryFilterId
+            value: "63"
+          - name: articleId
+            value: "131540"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 07:16:23 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: expires
+          value: Thu, 23 Apr 2026 07:16:23 GMT
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: vary
+          value: Accept-Encoding
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19983"
+        - name: x-ratelimit-requests-reset
+          value: "2538109"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 1a99947e0a7029f7dc01802164cfa2efb8072370aa1a3ca8343563d462217d20
+      body:
+        type: json
+        data: |-
+          {
+            "article": {
+              "articleId": 131540,
+              "articleNo": "002-001-000001R",
+              "articleProductName": "Injection Pump",
+              "supplierName": "REMANTE",
+              "supplierId": 814,
+              "articleMediaType": "JPEG",
+              "articleMediaFileName": "a87fb8344298bbf9babc7be7c284fef7bd75cac3.webp",
+              "articleInfo": {
+                "articleId": 131540,
+                "articleNo": "002-001-000001R",
+                "supplierId": 814,
+                "supplierName": "REMANTE",
+                "isAccessory": 0,
+                "articleProductName": "Injection Pump"
+              },
+              "allSpecifications": [
+                {
+                  "criteriaName": "Weight [kg]",
+                  "criteriaValue": "9,20"
+                },
+                {
+                  "criteriaName": "Fuel Type",
+                  "criteriaValue": "5"
+                },
+                {
+                  "criteriaName": "Exchange Part",
+                  "criteriaValue": ""
+                },
+                {
+                  "criteriaName": "Guarantee",
+                  "criteriaValue": "2"
+                },
+                {
+                  "criteriaName": "Generally overhauled",
+                  "criteriaValue": ""
+                }
+              ],
+              "eanNo": {
+                "eanNumbers": "08595706500449"
+              },
+              "oemNo": [
+                {
+                  "oemBrand": "VW",
+                  "oemDisplayNo": "059 130 105 A"
+                },
+                {
+                  "oemBrand": "VW",
+                  "oemDisplayNo": "059 130 106 A"
+                },
+                {
+                  "oemBrand": "VW",
+                  "oemDisplayNo": "059 130 106 AX"
+                },
+                {
+                  "oemBrand": "VW",
+                  "oemDisplayNo": "059 130 106 D"
+                },
+                {
+                  "oemBrand": "VW",
+                  "oemDisplayNo": "059 130 106 DX"
+                },
+                {
+                  "oemBrand": "VW",
+                  "oemDisplayNo": "059 130 108 A"
+                },
+                {
+                  "oemBrand": "VW",
+                  "oemDisplayNo": "059 130 108 AX"
+                }
+              ],
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/814/a87fb8344298bbf9babc7be7c284fef7bd75cac3.webp",
+              "compatibleCars": [
+                {
+                  "vehicleId": 7742,
+                  "modelId": 265,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A8 D2 (4D2, 4D8)",
+                  "typeEngineName": "2.5 TDI",
+                  "constructionIntervalStart": "1997-01-01",
+                  "constructionIntervalEnd": "2000-04-01"
+                },
+                {
+                  "vehicleId": 8319,
+                  "modelId": 1891,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A6 C5 (4B2, 4B4)",
+                  "typeEngineName": "2.5 TDI",
+                  "constructionIntervalStart": "1997-07-01",
+                  "constructionIntervalEnd": "2005-01-01"
+                },
+                {
+                  "vehicleId": 8817,
+                  "modelId": 1891,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A6 C5 (4B2, 4B4)",
+                  "typeEngineName": "2.5 TDI quattro",
+                  "constructionIntervalStart": "1997-07-01",
+                  "constructionIntervalEnd": "2005-01-01"
+                },
+                {
+                  "vehicleId": 8828,
+                  "modelId": 265,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A8 D2 (4D2, 4D8)",
+                  "typeEngineName": "2.5 TDI quattro",
+                  "constructionIntervalStart": "1997-07-01",
+                  "constructionIntervalEnd": "2000-04-01"
+                },
+                {
+                  "vehicleId": 8886,
+                  "modelId": 253,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A4 B5 (8D2)",
+                  "typeEngineName": "2.5 TDI",
+                  "constructionIntervalStart": "1997-09-01",
+                  "constructionIntervalEnd": "2000-11-01"
+                },
+                {
+                  "vehicleId": 8887,
+                  "modelId": 253,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A4 B5 (8D2)",
+                  "typeEngineName": "2.5 TDI quattro",
+                  "constructionIntervalStart": "1997-09-01",
+                  "constructionIntervalEnd": "2000-11-01"
+                },
+                {
+                  "vehicleId": 8893,
+                  "modelId": 3485,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A4 B5 Avant (8D5)",
+                  "typeEngineName": "2.5 TDI",
+                  "constructionIntervalStart": "1997-09-01",
+                  "constructionIntervalEnd": "2001-09-01"
+                },
+                {
+                  "vehicleId": 8894,
+                  "modelId": 3485,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A4 B5 Avant (8D5)",
+                  "typeEngineName": "2.5 TDI quattro",
+                  "constructionIntervalStart": "1997-09-01",
+                  "constructionIntervalEnd": "2001-09-01"
+                },
+                {
+                  "vehicleId": 8947,
+                  "modelId": 3395,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A6 C5 Avant (4B5, 4B6)",
+                  "typeEngineName": "2.5 TDI",
+                  "constructionIntervalStart": "1997-12-01",
+                  "constructionIntervalEnd": "2005-01-01"
+                },
+                {
+                  "vehicleId": 8948,
+                  "modelId": 3395,
+                  "manufacturerName": "AUDI",
+                  "modelName": "A6 C5 Avant (4B5, 4B6)",
+                  "typeEngineName": "2.5 TDI quattro",
+                  "constructionIntervalStart": "1997-12-01",
+                  "constructionIntervalEnd": "2005-01-01"
+                },
+                {
+                  "vehicleId": 10178,
+                  "modelId": 1907,
+                  "manufacturerName": "VW",
+                  "modelName": "PASSAT B5 Variant (3B5)",
+                  "typeEngineName": "2.5 TDI",
+                  "constructionIntervalStart": "1998-07-01",
+                  "constructionIntervalEnd": "2000-11-01"
+                },
+                {
+                  "vehicleId": 10179,
+                  "modelId": 1568,
+                  "manufacturerName": "VW",
+                  "modelName": "PASSAT B5 (3B2)",
+                  "typeEngineName": "2.5 TDI",
+                  "constructionIntervalStart": "1998-07-01",
+                  "constructionIntervalEnd": "2000-11-01"
+                },
+                {
+                  "vehicleId": 11542,
+                  "modelId": 1568,
+                  "manufacturerName": "VW",
+                  "modelName": "PASSAT B5 (3B2)",
+                  "typeEngineName": "2.5 TDI Syncro/4motion",
+                  "constructionIntervalStart": "1998-12-01",
+                  "constructionIntervalEnd": "2000-11-01"
+                },
+                {
+                  "vehicleId": 11543,
+                  "modelId": 1907,
+                  "manufacturerName": "VW",
+                  "modelName": "PASSAT B5 Variant (3B5)",
+                  "typeEngineName": "2.5 TDI Syncro/4motion",
+                  "constructionIntervalStart": "1998-12-01",
+                  "constructionIntervalEnd": "2000-11-01"
+                },
+                {
+                  "vehicleId": 15531,
+                  "modelId": 4736,
+                  "manufacturerName": "VW",
+                  "modelName": "PASSAT B5.5 (3B3)",
+                  "typeEngineName": "2.5 TDI",
+                  "constructionIntervalStart": "2000-11-01",
+                  "constructionIntervalEnd": "2005-05-01"
+                },
+                {
+                  "vehicleId": 15536,
+                  "modelId": 4737,
+                  "manufacturerName": "VW",
+                  "modelName": "PASSAT B5.5 Variant (3B6)",
+                  "typeEngineName": "2.5 TDI",
+                  "constructionIntervalStart": "2000-11-01",
+                  "constructionIntervalEnd": "2005-05-01"
+                },
+                {
+                  "vehicleId": 15781,
+                  "modelId": 4736,
+                  "manufacturerName": "VW",
+                  "modelName": "PASSAT B5.5 (3B3)",
+                  "typeEngineName": "2.5 TDI 4motion",
+                  "constructionIntervalStart": "2000-11-01",
+                  "constructionIntervalEnd": "2005-05-01"
+                },
+                {
+                  "vehicleId": 15785,
+                  "modelId": 4737,
+                  "manufacturerName": "VW",
+                  "modelName": "PASSAT B5.5 Variant (3B6)",
+                  "typeEngineName": "2.5 TDI 4motion",
+                  "constructionIntervalStart": "2000-11-01",
+                  "constructionIntervalEnd": "2005-05-01"
+                }
+              ]
+            }
+          }

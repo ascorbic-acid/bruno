@@ -1,0 +1,29 @@
+meta {
+  name: Has Entry
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BASE_API}}.home_features.suggestion_complaint_box.suggestion_complaint_box.has_entry
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: token 1d256b1478ea3f9:9d2466455689ffd
+}
+
+body:json {
+  {
+      "json_data": {
+          "filters": {
+              "name": "SC-Complaint-0001012"
+          }
+      }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

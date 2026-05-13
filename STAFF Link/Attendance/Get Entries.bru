@@ -1,0 +1,44 @@
+meta {
+  name: Get Entries
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BASE_API}}.home_features.attendance.attendance.get_entries
+  body: json
+  auth: inherit
+}
+
+headers {
+  Cache-Control: no-cache
+  Postman-Token: <calculated when request is sent>
+  Authorization: {{auth_token}}
+  ~Content-Type: application/json
+  ~Content-Length: <calculated when request is sent>
+  ~Host: <calculated when request is sent>
+  ~User-Agent: PostmanRuntime/7.39.1
+  ~Accept: */*
+  ~Accept-Encoding: gzip, deflate, br
+  ~Connection: keep-alive
+}
+
+body:json {
+  {
+      "json_data": {
+          "filters": {
+              "page": 1,
+              "page_size": 20,
+              "name": null,
+              "log_type": null,
+              "time_from": null,
+              "time_to": null,
+              "term": null
+          }
+      }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

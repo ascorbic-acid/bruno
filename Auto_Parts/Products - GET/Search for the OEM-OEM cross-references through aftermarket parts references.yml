@@ -1,0 +1,1245 @@
+info:
+  name: Search for the OEM/OEM cross-references through aftermarket parts references
+  type: http
+  seq: 11
+
+http:
+  method: GET
+  url: "{{base_url}}/artlookup/search-for-the-oem-cross-references-through-aftermarket-parts-references/article-oem-no/4853009T50"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/artlookup/search-for-the-oem-cross-references-through-aftermarket-parts-references/article-oem-no/4853009T50"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 08:14:29 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 08:14:29 GMT
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: vary
+          value: Accept-Encoding
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19963"
+        - name: x-ratelimit-requests-reset
+          value: "2534623"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: f9bef7fceb7d9bb66c8557c67d30ef6b055f1332b992342c2d576804e11f5658
+      body:
+        type: json
+        data: |-
+          {
+            "countArticles": 289,
+            "articles": [
+              {
+                "crossManufacturerName": "HITACHI",
+                "crossNumber": "2006805"
+              },
+              {
+                "crossManufacturerName": "HITACHI",
+                "crossNumber": "2006869"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "48530-02490"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "48530-02491"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "48530-09R00"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "48530-09W70"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "48530-09W90"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "48530-09X20"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "48530-12C30"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002510"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002830"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002A00"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002A10"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002A20"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002A30"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002A50"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002A70"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002A90"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002B10"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002B90"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002F20"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853002F50"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853003A40"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853009N70"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853009N90"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853009R00"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853009R11"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853009R20"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853009T50"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853009T51"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853009W71"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853012C40"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853012C41"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853047080"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853047120"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853047140"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853047260"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853080379"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853080533"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853080636"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "4853080637"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "485308Z025"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "485308Z026"
+              },
+              {
+                "crossManufacturerName": "LEXUS",
+                "crossNumber": "485308Z030"
+              },
+              {
+                "crossManufacturerName": "METACO",
+                "crossNumber": "4820-123"
+              },
+              {
+                "crossManufacturerName": "METACO",
+                "crossNumber": "4820123"
+              },
+              {
+                "crossManufacturerName": "NISSAN",
+                "crossNumber": "4853009W10"
+              },
+              {
+                "crossManufacturerName": "NISSAN",
+                "crossNumber": "4853080420"
+              },
+              {
+                "crossManufacturerName": "SACHS",
+                "crossNumber": "314890"
+              },
+              {
+                "crossManufacturerName": "SACHS",
+                "crossNumber": "318508"
+              },
+              {
+                "crossManufacturerName": "SCION",
+                "crossNumber": "48530-12E10"
+              },
+              {
+                "crossManufacturerName": "SCION",
+                "crossNumber": "48530-80420"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530 09 T50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02490"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02491"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02500"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02501"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02890"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02A00"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02A10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02A20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02A70"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-02B60"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09N70"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09N80"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09R00"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09R01"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09R10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09R20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09S40"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09S90"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09S91"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09T50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09W10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09W20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09W30"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09W40"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09W50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09W60"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09W70"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09W90"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09X20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-09Y20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-12C30"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-12C40"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-12C41"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-12C50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-12C51"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-12E10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-47080"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-47140"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-47260"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-47261"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-47280"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-47281"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80379"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80382"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80395"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80396"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80420"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80444"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80447"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80499"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80500"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80501"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80502"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80503"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80504"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80533"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80534"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80636"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80639"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80695"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530-80700"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002490"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002491"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002492"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002500"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002501"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002502"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002510"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002540"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002540C"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002541"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002542"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002543"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002830"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002831"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002890"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002891"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002A00"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002A01"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002A10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002A20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002A30"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002A50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002A70"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002A90"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002B10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002B60"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002B90"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002E10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002E20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002E30"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002E50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002E60"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002F20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002F50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002F70"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002G40"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002G80"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853002J00"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853003A40"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009N70"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009N80"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009N90"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009P00"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009R00"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009R01"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009R10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009R11"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009R20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009R30"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009R31"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009R32"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009S40"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009S90"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009S91"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009T50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009T51"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009W10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009W11"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009W20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009W70"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009W71"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009W72"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853009Y20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012800"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012C30"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012C30A"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012C40"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012C40A"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012C41"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012C50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012C51"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012D50"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012E10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012E10B"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012F20"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853012F70"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047080"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047081"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047090"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047091"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047120"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047121"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047140"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047141"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047260"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047261"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047280"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853047281"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853049895"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080379"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080379A"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080379B"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080380"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080380A"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080382"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080395"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080396"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080396A"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080400"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080420"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080420B"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080420C"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080421"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080422"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080444"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080444A"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080445"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080447"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080449"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080450"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080499"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080500"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080501"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080502"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080503"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080504"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080531"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080532"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080533"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080534"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080552"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080578"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080579"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080636"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080637"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080639"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080649"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080694"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080695"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080696"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080697"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080699"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080700"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "4853080749"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z011"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z024"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z025"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z026"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z030"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z042"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z043"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z044"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z045"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z050"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "485308Z052"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530W9005"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530W9065"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530ZE500"
+              },
+              {
+                "crossManufacturerName": "TOYOTA",
+                "crossNumber": "48530ZE510"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4.853E+16"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4.853E+36"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "48530-02542"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "48530-09R31"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002540"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002541"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002542"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002543"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002E10"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002E30"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002G40"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002G60"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002G80"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002G90"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853002J00"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853009P00"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853009R30"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853009R31"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "4853009R32"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "485308Z011"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "485308Z041"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "485308Z042"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "485308Z043"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "485308Z050"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "485308Z051"
+              },
+              {
+                "crossManufacturerName": "TOYOTA (FAW)",
+                "crossNumber": "485308Z052"
+              }
+            ]
+          }

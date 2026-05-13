@@ -1,0 +1,2526 @@
+info:
+  name: Equivalent OEM Numbers
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: https://auto-parts-catalog.p.rapidapi.com/articles-oem/all-equal-oem-no
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  body:
+    type: form-urlencoded
+    data:
+      - name: langId
+        value: "4"
+      - name: articleOemNo
+        value: "84331091"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: https://auto-parts-catalog.p.rapidapi.com/articles-oem/all-equal-oem-no
+      method: POST
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      body:
+        type: form-urlencoded
+        data:
+          - name: langId
+            value: "4"
+          - name: articleOemNo
+            value: 517501D000
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 07:48:34 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 07:48:34 GMT
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: vary
+          value: Accept-Encoding
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19976"
+        - name: x-ratelimit-requests-reset
+          value: "2536178"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: c7e2919da47fbb4ee312f4ecc4a648c8d80ab70639b8c3713d76ec04e5c1fdb5
+      body:
+        type: json
+        data: |-
+          [
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 1219246,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "1282-011",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                }
+              ]
+            },
+            {
+              "articleId": 1219246,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "1282-011",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                }
+              ]
+            },
+            {
+              "articleId": 2770765,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "33-1664",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                }
+              ]
+            },
+            {
+              "articleId": 2770765,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "33-1664",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                }
+              ]
+            },
+            {
+              "articleId": 3171857,
+              "articleSearchNo": "517501D000",
+              "articleNo": "408-07185",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 3171857,
+              "articleSearchNo": "517501D000",
+              "articleNo": "408-07185",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 3417226,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "46217",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                }
+              ]
+            },
+            {
+              "articleId": 3417226,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "46217",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                }
+              ]
+            },
+            {
+              "articleId": 3417226,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "46217",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                }
+              ]
+            },
+            {
+              "articleId": 5850138,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "AZMT-42-050-1308",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 5850138,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "AZMT-42-050-1308",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 7501506,
+              "articleSearchNo": "517501D000",
+              "articleNo": "HW11013",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517504R000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517504R000"
+                }
+              ]
+            },
+            {
+              "articleId": 7501506,
+              "articleSearchNo": "517501D000",
+              "articleNo": "HW11013",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517504R000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517504R000"
+                }
+              ]
+            },
+            {
+              "articleId": 7800746,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "KLP-HY-521P",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                }
+              ]
+            },
+            {
+              "articleId": 7800746,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "KLP-HY-521P",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                }
+              ]
+            },
+            {
+              "articleId": 8652983,
+              "articleSearchNo": "517501D000",
+              "articleNo": "PW51001",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "0K99333062A"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "0K99333062A"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "0K99333062B"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "0K99333062B"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "1146119"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "1333147"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "1473166"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "1481984"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "3395499"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "3555333"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "3903036"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "4432023"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "4836985"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "513613E000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51730M6000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51730M6000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501J000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501J000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501P000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501P000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501S000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501Y000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175025000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175025001"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517502K000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517504D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517504D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517504R000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517504R000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750A5000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750C1000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750C1000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750C1100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750C5000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750C5000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750F2000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750J9000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750J9000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175207000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175207000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517522K000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517522K000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517523A000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517523A000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "527103X000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "527103X000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "527103X100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "527103X100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "527104D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "527104D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5271225000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5271225000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "52730C1100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "52730C1100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "52730C1110"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "52730C1110"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "52730G2000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "52730G2000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "52730G3AA0"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "52730G3AA0"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "52730G4AA0"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "52730G4AA0"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "52750B2050"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "52750B2050"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "527521C000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "527521C000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "527552E000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "527552E000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "527552G000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "527552G000"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "6517013"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "6586309"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "6789185"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "6E5Z1104AA"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "6E5Z1104BA"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "7E5Z1107A"
+                },
+                {
+                  "oemBrand": "GENERAL MOTORS",
+                  "oemDisplayNo": "94501734"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "AE5Z1107A"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "BP4K33062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "BP4L33062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "C23633062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "G14V2615X"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "G14V2615XA"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "G14V2615XB"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GF4K2615X"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GF4K2615XA"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GF4K2615XB"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GJ2133062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GJ6A33062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GK2H2615X"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GK2H2615XA"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GR1A33062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GR1L33062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "GR1L33062A"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "H2MZ1109G"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "J00Y33062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "KD3133062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "KD3533062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "L20633062"
+                },
+                {
+                  "oemBrand": "FORD",
+                  "oemDisplayNo": "UM5133062"
+                },
+                {
+                  "oemBrand": "MAZDA",
+                  "oemDisplayNo": "UM5133062"
+                }
+              ]
+            },
+            {
+              "articleId": 8849426,
+              "articleSearchNo": "517501D000",
+              "articleNo": "RL-2279",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 9678131,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "W413750",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517504R000"
+                }
+              ]
+            },
+            {
+              "articleId": 9678131,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "W413750",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517504R000"
+                }
+              ]
+            },
+            {
+              "articleId": 11385959,
+              "articleSearchNo": "517501D000",
+              "articleNo": "9427005",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517502E000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517502E100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503A003"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 44961953,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "RHY-820003",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                }
+              ]
+            },
+            {
+              "articleId": 44961953,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "RHY-820003",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 412619,
+              "articleSearchNo": "517501D000",
+              "articleNo": "04-P432",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 2912429,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "3529",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                }
+              ]
+            },
+            {
+              "articleId": 3171857,
+              "articleSearchNo": "517501D000",
+              "articleNo": "408-07185",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 3171857,
+              "articleSearchNo": "517501D000",
+              "articleNo": "408-07185",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 3417226,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "46217",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                }
+              ]
+            },
+            {
+              "articleId": 3417226,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "46217",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                }
+              ]
+            },
+            {
+              "articleId": 3417226,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "46217",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                }
+              ]
+            },
+            {
+              "articleId": 5187456,
+              "articleSearchNo": "517501D000",
+              "articleNo": "906571",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 5306407,
+              "articleSearchNo": "517501D000",
+              "articleNo": "9427021",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517504R000"
+                }
+              ]
+            },
+            {
+              "articleId": 5850138,
+              "articleSearchNo": "517501D000",
+              "articleNo": "AZMT-42-050-1308",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 5850138,
+              "articleSearchNo": "517501D000",
+              "articleNo": "AZMT-42-050-1308",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 7384850,
+              "articleSearchNo": "517501D000",
+              "articleNo": "GSP-9427021",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517504R000"
+                }
+              ]
+            },
+            {
+              "articleId": 7504066,
+              "articleSearchNo": "517501D000",
+              "articleNo": "HY-WB-11795",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51718-26000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51718-26500"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51718-26500"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51718-37000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51718-38010"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51720-2G000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51720-3A000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517201D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517201D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517202T000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517202T000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5172038110"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5172038110"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517203A101"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517203A101"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517203A101AT"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517203A101AT"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517203S100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517203S100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "517501D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "517503K100"
+                }
+              ]
+            },
+            {
+              "articleId": 8182503,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "MR 0808",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                }
+              ]
+            },
+            {
+              "articleId": 8182503,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "MR 0808",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                }
+              ]
+            },
+            {
+              "articleId": 8182503,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "MR 0808",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039603"
+                }
+              ]
+            },
+            {
+              "articleId": 8238583,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "N 1058",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                }
+              ]
+            },
+            {
+              "articleId": 8238583,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "N 1058",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39600"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                }
+              ]
+            },
+            {
+              "articleId": 17287285,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "971510",
+              "oemNo": [
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                }
+              ]
+            },
+            {
+              "articleId": 44961953,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "RHY-820003",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                }
+              ]
+            },
+            {
+              "articleId": 44961953,
+              "articleSearchNo": "51750-1D000",
+              "articleNo": "RHY-820003",
+              "oemNo": [
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-1D000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-39603"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-3K100"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "51750-4R000"
+                },
+                {
+                  "oemBrand": "HYUNDAI",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039600"
+                },
+                {
+                  "oemBrand": "KIA",
+                  "oemDisplayNo": "5175039603"
+                }
+              ]
+            }
+          ]

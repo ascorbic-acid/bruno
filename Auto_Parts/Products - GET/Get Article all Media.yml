@@ -1,0 +1,114 @@
+info:
+  name: " Get Article all Media"
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: "{{base_url}}/articles/article-all-media-info?articleId=2880956&langId=4"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  params:
+    - name: articleId
+      value: "2880956"
+      type: query
+    - name: langId
+      value: "4"
+      type: query
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/article-all-media-info?articleId=2880956&langId=4"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      params:
+        - name: articleId
+          value: "2880956"
+          type: query
+        - name: langId
+          value: "4"
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 08:27:08 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 08:27:08 GMT
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: vary
+          value: Accept-Encoding
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19954"
+        - name: x-ratelimit-requests-reset
+          value: "2533864"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 3280511a6b7df2ffdeca2480321a24a2901b6bda45db5cca7bda75cf078dcc91
+      body:
+        type: json
+        data: |-
+          [
+            {
+              "articleMediaType": "JPEG",
+              "articleMediaFileName": "7e72191f602d67ed1d4b432857bd98d15ea4bd86.webp",
+              "supplierId": 257,
+              "mediaInformation": "Picture",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/257/7e72191f602d67ed1d4b432857bd98d15ea4bd86.webp"
+            },
+            {
+              "articleMediaType": "JPEG",
+              "articleMediaFileName": "b42870aba15bf958e38b0637f458f23f66cfc793.webp",
+              "supplierId": 257,
+              "mediaInformation": "Picture",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/257/b42870aba15bf958e38b0637f458f23f66cfc793.webp"
+            }
+          ]

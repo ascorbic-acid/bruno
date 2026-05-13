@@ -1,0 +1,183 @@
+info:
+  name: Get Complete Details for Article Id
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{base_url}}/articles/article-complete-details/type-id/1?articleId=1848656&langId=4&countryFilterId=63"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  params:
+    - name: articleId
+      value: "1848656"
+      type: query
+    - name: langId
+      value: "4"
+      type: query
+    - name: countryFilterId
+      value: "63"
+      type: query
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/article-complete-details/type-id/1?articleId=235689&langId=4&countryFilterId=63"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      params:
+        - name: articleId
+          value: "235689"
+          type: query
+        - name: langId
+          value: "4"
+          type: query
+        - name: countryFilterId
+          value: "63"
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 17:03:45 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 17:03:45 GMT
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: vary
+          value: Accept-Encoding
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19894"
+        - name: x-ratelimit-requests-reset
+          value: "2502867"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 91ec0d0a811cdc52aa17665a403f16c2f523e011b643109cfd70cf1059290641
+      body:
+        type: json
+        data: |-
+          {
+            "article": {
+              "articleId": 235689,
+              "articleNo": "011485",
+              "articleProductName": "Alternator",
+              "supplierName": "DA SILVA",
+              "supplierId": 332,
+              "articleMediaType": "PDF",
+              "articleMediaFileName": "af267c72a85a6dea97ae15bbe7ad05c30d46026e.pdf",
+              "articleInfo": {
+                "articleId": 235689,
+                "articleNo": "011485",
+                "supplierId": 332,
+                "supplierName": "DA SILVA",
+                "isAccessory": 0,
+                "articleProductName": "Alternator"
+              },
+              "allSpecifications": [
+                {
+                  "criteriaName": "Voltage [V]",
+                  "criteriaValue": "12"
+                },
+                {
+                  "criteriaName": "Alternator Charging Current [A]",
+                  "criteriaValue": "230"
+                },
+                {
+                  "criteriaName": "Belt Pulley Ø [mm]",
+                  "criteriaValue": "49"
+                },
+                {
+                  "criteriaName": "Clamp",
+                  "criteriaValue": "M8 B+"
+                },
+                {
+                  "criteriaName": "Pulleys",
+                  "criteriaValue": "2"
+                },
+                {
+                  "criteriaName": "Number of grooves",
+                  "criteriaValue": "7"
+                }
+              ],
+              "eanNo": {
+                "eanNumbers": "3599771164594"
+              },
+              "oemNo": [
+                {
+                  "oemBrand": "BMW",
+                  "oemDisplayNo": "12317560988"
+                },
+                {
+                  "oemBrand": "BMW",
+                  "oemDisplayNo": "12317560989"
+                }
+              ],
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/PDF/332/af267c72a85a6dea97ae15bbe7ad05c30d46026e.pdf",
+              "compatibleCars": [
+                {
+                  "vehicleId": 23280,
+                  "modelId": 6414,
+                  "manufacturerName": "BMW",
+                  "modelName": "X5 (E70)",
+                  "typeEngineName": "3.0 si",
+                  "constructionIntervalStart": "2006-10-01",
+                  "constructionIntervalEnd": "2008-09-01"
+                },
+                {
+                  "vehicleId": 30906,
+                  "modelId": 6414,
+                  "manufacturerName": "BMW",
+                  "modelName": "X5 (E70)",
+                  "typeEngineName": "xDrive 30 i",
+                  "constructionIntervalStart": "2008-10-01",
+                  "constructionIntervalEnd": "2010-03-01"
+                }
+              ]
+            }
+          }

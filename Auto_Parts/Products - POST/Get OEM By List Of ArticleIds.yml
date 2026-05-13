@@ -1,0 +1,148 @@
+info:
+  name: Get OEM By List Of ArticleIds
+  type: http
+  seq: 4
+
+http:
+  method: POST
+  url: "{{base_url}}/articles/get-oems-by-list-of-articles-ids"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  body:
+    type: json
+    data: |-
+      {
+        "articleIds": [
+          5522538,
+          6822931,
+          75733765
+        ]
+      }
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: https://auto-parts-catalog.p.rapidapi.com/articles/get-oems-by-list-of-articles-ids
+      method: POST
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      body:
+        type: json
+        data: |-
+          {
+            "articleIds": [
+              5522538,
+              6822931,
+              75733765
+            ]
+          }
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 07:21:55 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: expires
+          value: Thu, 23 Apr 2026 07:21:55 GMT
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: vary
+          value: Accept-Encoding
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19979"
+        - name: x-ratelimit-requests-reset
+          value: "2537777"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 83fea6965a7ffba92c38f2b964d0a378ba58886617dce91f548cca4efac802c6
+      body:
+        type: json
+        data: |-
+          {
+            "count": 3,
+            "articles": [
+              {
+                "articleId": 5522538,
+                "oemNo": [
+                  {
+                    "oemBrand": "HYUNDAI",
+                    "oemDisplayNo": "28113-2H000"
+                  }
+                ]
+              },
+              {
+                "articleId": 6822931,
+                "oemNo": [
+                  {
+                    "oemBrand": "HYUNDAI",
+                    "oemDisplayNo": "28113-2H000"
+                  }
+                ]
+              },
+              {
+                "articleId": 75733765,
+                "oemNo": [
+                  {
+                    "oemBrand": "HYUNDAI",
+                    "oemDisplayNo": "281132H000"
+                  },
+                  {
+                    "oemBrand": "KIA",
+                    "oemDisplayNo": "281132H000"
+                  },
+                  {
+                    "oemBrand": "HYUNDAI (BEIJING)",
+                    "oemDisplayNo": "281132H000"
+                  },
+                  {
+                    "oemBrand": "KIA (DYK)",
+                    "oemDisplayNo": "281132H000"
+                  }
+                ]
+              }
+            ]
+          }

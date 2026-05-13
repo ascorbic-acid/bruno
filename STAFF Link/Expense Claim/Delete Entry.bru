@@ -1,0 +1,27 @@
+meta {
+  name: Delete Entry
+  type: http
+  seq: 5
+}
+
+post {
+  url: {{BASE_API}}.home_features.expense_claim.expense_claim.delete_entry
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: token 1d256b1478ea3f9:9d2466455689ffd
+}
+
+body:json {
+  {
+      "json_data": {
+          "name": "HR-EXP-2025-00020"
+      }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

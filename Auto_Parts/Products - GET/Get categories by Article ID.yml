@@ -1,0 +1,150 @@
+info:
+  name: Get categories by Article ID
+  type: http
+  seq: 14
+
+http:
+  method: GET
+  url: "{{base_url}}/articles/get-article-categories/article-id/6159438/lang-id/4"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/get-article-categories/article-id/6159438/lang-id/4"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 08:06:09 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: expires
+          value: Thu, 23 Apr 2026 08:06:09 GMT
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: vary
+          value: Accept-Encoding
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19966"
+        - name: x-ratelimit-requests-reset
+          value: "2535123"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: b317860bd43be0a04b7179fc489a576db795fd7c83600cef7d88d641810af54f
+      body:
+        type: json
+        data: |-
+          [
+            {
+              "articleId": 6159438,
+              "articleNo": "C 2029",
+              "categoryId": 100260,
+              "categoryParentId": 100005,
+              "categoryName": "Air Filter",
+              "vehicleTypes": "PC,Motorcycle",
+              "categoryParentName": [
+                {
+                  "categoryId": 100005,
+                  "categoryName": "Filters"
+                }
+              ]
+            },
+            {
+              "articleId": 6159438,
+              "articleNo": "C 2029",
+              "categoryId": 100384,
+              "categoryParentId": 100383,
+              "categoryName": "Air Filter/ Housing",
+              "vehicleTypes": "PC,Motorcycle",
+              "categoryParentName": [
+                {
+                  "categoryId": 100383,
+                  "categoryName": "Air Supply"
+                },
+                {
+                  "categoryId": 100002,
+                  "categoryName": "Engine"
+                }
+              ]
+            },
+            {
+              "articleId": 6159438,
+              "articleNo": "C 2029",
+              "categoryId": 100597,
+              "categoryParentId": 100019,
+              "categoryName": "Service Intervals",
+              "vehicleTypes": "PC,Motorcycle",
+              "categoryParentName": [
+                {
+                  "categoryId": 100019,
+                  "categoryName": "Maintenance Service Parts"
+                }
+              ]
+            },
+            {
+              "articleId": 6159438,
+              "articleNo": "C 2029",
+              "categoryId": 103780,
+              "categoryParentId": 103777,
+              "categoryName": "Air Filter",
+              "vehicleTypes": "PC,Motorcycle",
+              "categoryParentName": [
+                {
+                  "categoryId": 103777,
+                  "categoryName": "Filters"
+                },
+                {
+                  "categoryId": 103671,
+                  "categoryName": "Motorcycle"
+                }
+              ]
+            }
+          ]

@@ -1,0 +1,251 @@
+info:
+  name: Selection of the criteria for articles and vehicle
+  type: http
+  seq: 18
+
+http:
+  method: GET
+  url: "{{base_url}}/articles/selection-of-the-criteria-for-articles-and-vehicle/type-id/1/product-id/1/vehicle-id/108275/supplier-id/434/lang-id/4/country-filter-id/63"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/selection-of-the-criteria-for-articles-and-vehicle/type-id/1/product-id/1/vehicle-id/108275/supplier-id/434/lang-id/4/country-filter-id/63"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 08:01:36 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 08:01:36 GMT
+        - name: vary
+          value: Accept-Encoding
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19970"
+        - name: x-ratelimit-requests-reset
+          value: "2535396"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 10b23c4270bfcff4f319e404cc4c77031602e78f4370a34b0749ff8d232f48c4
+      body:
+        type: json
+        data: |-
+          {
+            "countArticles": 27,
+            "articles": [
+              {
+                "articleId": 6522838,
+                "criteriaName": "Voltage [V]",
+                "criteriaValue": "12",
+                "type": "MANDATORY,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6522838,
+                "criteriaName": "Cold-test Current, EN [A]",
+                "criteriaValue": "540",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6522838,
+                "criteriaName": "Battery Capacity [Ah]",
+                "criteriaValue": "53",
+                "type": "MANDATORY,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6522838,
+                "criteriaName": "Length [mm]",
+                "criteriaValue": "207",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6522838,
+                "criteriaName": "Width [mm]",
+                "criteriaValue": "175",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6522838,
+                "criteriaName": "Height [mm]",
+                "criteriaValue": "190",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6522838,
+                "criteriaName": "Terminal Type",
+                "criteriaValue": "EN",
+                "type": "OPTIONAL"
+              },
+              {
+                "articleId": 6522838,
+                "criteriaName": "Hold-down Type",
+                "criteriaValue": "13",
+                "type": "OPTIONAL"
+              },
+              {
+                "articleId": 6522838,
+                "criteriaName": "Post Positions",
+                "criteriaValue": "20",
+                "type": "OPTIONAL"
+              },
+              {
+                "articleId": 6543063,
+                "criteriaName": "Voltage [V]",
+                "criteriaValue": "12",
+                "type": "MANDATORY,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6543063,
+                "criteriaName": "Cold-test Current, EN [A]",
+                "criteriaValue": "450",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6543063,
+                "criteriaName": "Battery Capacity [Ah]",
+                "criteriaValue": "50",
+                "type": "MANDATORY,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6543063,
+                "criteriaName": "Length [mm]",
+                "criteriaValue": "207",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6543063,
+                "criteriaName": "Width [mm]",
+                "criteriaValue": "175",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6543063,
+                "criteriaName": "Height [mm]",
+                "criteriaValue": "190",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6543063,
+                "criteriaName": "Terminal Type",
+                "criteriaValue": "EN",
+                "type": "OPTIONAL"
+              },
+              {
+                "articleId": 6543063,
+                "criteriaName": "Hold-down Type",
+                "criteriaValue": "13",
+                "type": "OPTIONAL"
+              },
+              {
+                "articleId": 6543063,
+                "criteriaName": "Post Positions",
+                "criteriaValue": "20",
+                "type": "OPTIONAL"
+              },
+              {
+                "articleId": 6617024,
+                "criteriaName": "Voltage [V]",
+                "criteriaValue": "12",
+                "type": "MANDATORY,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6617024,
+                "criteriaName": "Cold-test Current, EN [A]",
+                "criteriaValue": "540",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6617024,
+                "criteriaName": "Battery Capacity [Ah]",
+                "criteriaValue": "55",
+                "type": "MANDATORY,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6617024,
+                "criteriaName": "Length [mm]",
+                "criteriaValue": "207",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6617024,
+                "criteriaName": "Width [mm]",
+                "criteriaValue": "175",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6617024,
+                "criteriaName": "Height [mm]",
+                "criteriaValue": "190",
+                "type": "OPTIONAL,ONLY_ARTICLE"
+              },
+              {
+                "articleId": 6617024,
+                "criteriaName": "Battery",
+                "criteriaValue": "49",
+                "type": "OPTIONAL"
+              },
+              {
+                "articleId": 6617024,
+                "criteriaName": "Hold-down Type",
+                "criteriaValue": "13",
+                "type": "OPTIONAL"
+              },
+              {
+                "articleId": 6617024,
+                "criteriaName": "Post Positions",
+                "criteriaValue": "20",
+                "type": "OPTIONAL"
+              }
+            ]
+          }

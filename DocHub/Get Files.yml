@@ -1,0 +1,24 @@
+info:
+  name: Get Files
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{BASE_API}}.doc_hub.index.get_files"
+  headers:
+    - name: Authorization
+      value: "{{auth_token}}"
+  body:
+    type: json
+    data: |-
+      {
+          "folder": "Home/DocHub/{{TEST_USER}}"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

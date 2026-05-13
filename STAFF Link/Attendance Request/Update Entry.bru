@@ -1,0 +1,46 @@
+meta {
+  name: Update Entry
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{BASE_API}}.home_features.attendance_req.attendance_req.update_attendance_req_entry
+  body: json
+  auth: inherit
+}
+
+headers {
+  Cache-Control: no-cache
+  Postman-Token: <calculated when request is sent>
+  Content-Type: application/json
+  Content-Length: <calculated when request is sent>
+  Host: <calculated when request is sent>
+  User-Agent: PostmanRuntime/7.39.1
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Connection: keep-alive
+  Authorization: {{auth_token}}
+}
+
+body:json {
+  {
+      "json_data": {
+          "attendance_req_entry": {
+              "name": "HR-ARQ-25-05-00010-3",
+              "from_date": "2024-11-24", 
+              "to_date": "2024-11-24",
+              "from_time": "13:00:00",
+              "to_time": "14:00:00",
+              "half_day": false,
+              "half_day_date": null,
+              "reason": "other", // work_from_home | on_duty | other
+              "explanation": "i have good reason!"
+          }
+      }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

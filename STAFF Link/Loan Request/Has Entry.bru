@@ -1,0 +1,38 @@
+meta {
+  name: Has Entry
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{BASE_API}}.home_features.loan_req.loan_req.has_entry
+  body: json
+  auth: inherit
+}
+
+headers {
+  Cache-Control: no-cache
+  Postman-Token: <calculated when request is sent>
+  Content-Type: application/json
+  Content-Length: <calculated when request is sent>
+  Host: <calculated when request is sent>
+  User-Agent: PostmanRuntime/7.39.1
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Connection: keep-alive
+  Authorization: {{auth_token}}
+}
+
+body:json {
+  {
+      "json_data": {
+          "filters": {
+              "name": "HR-EXP-2025-00001"
+          }
+      }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

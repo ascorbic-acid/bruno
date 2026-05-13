@@ -1,0 +1,81 @@
+info:
+  name: Manufacturer Info by Manufacturer ID
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: "{{base_url}}/manufacturers/find-by-id/184"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/manufacturers/find-by-id/184"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Sun, 26 Apr 2026 07:44:42 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Sun, 26 Apr 2026 07:44:42 GMT
+        - name: vary
+          value: Accept-Encoding
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19851"
+        - name: x-ratelimit-requests-reset
+          value: "2277210"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: c0d9f932352d6c297e29fafe62b41fcfa845c21d0f7bb669dd667ff9b06604c4
+      body:
+        type: json
+        data: |-
+          {
+            "manufacturerId": 184,
+            "manufacturerName": "KIA",
+            "vehicleTypes": "CV,Engine,PC,Bus",
+            "modelCount": 159,
+            "image": "https://fsn1.your-objectstorage.com/tecdoc2025/brands/184.png"
+          }

@@ -1,0 +1,1106 @@
+info:
+  name: Get compatible cars list by article number
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{base_url}}/articles/get-compatible-cars-by-article-number"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  body:
+    type: form-urlencoded
+    data:
+      - name: langId
+        value: "4"
+      - name: typeId
+        value: "1"
+      - name: countryFilterId
+        value: "63"
+      - name: articleNo
+        value: A6426S
+      - name: supplierId
+        value: "5"
+        disabled: true
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/get-compatible-cars-by-article-number"
+      method: POST
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      body:
+        type: form-urlencoded
+        data:
+          - name: langId
+            value: "4"
+          - name: typeId
+            value: "1"
+          - name: countryFilterId
+            value: "63"
+          - name: articleNo
+            value: C 2029
+          - name: supplierId
+            value: "4"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 07:18:38 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: expires
+          value: Thu, 23 Apr 2026 07:18:38 GMT
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: vary
+          value: Accept-Encoding
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19982"
+        - name: x-ratelimit-requests-reset
+          value: "2537974"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 9c79fb7a89a14e975fd15140e42ad7aaad3eb0421e66d0ed114b2ce40856afbf
+      body:
+        type: json
+        data: |-
+          {
+            "countArticles": 1,
+            "articles": [
+              {
+                "articleId": 6159438,
+                "articleNo": "C 2029",
+                "articleProductName": "Air Filter",
+                "supplierName": "MANN-FILTER",
+                "supplierId": 4,
+                "compatibleCars": [
+                  {
+                    "vehicleId": 4851,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.4 CVVT",
+                    "constructionIntervalStart": "2009-07-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 4852,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.6 CVVT",
+                    "constructionIntervalStart": "2009-06-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 4875,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2010-10-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 5135,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2007-09-01",
+                    "constructionIntervalEnd": "2012-11-01"
+                  },
+                  {
+                    "vehicleId": 5972,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.4 CVVT",
+                    "constructionIntervalStart": "2009-08-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 7305,
+                    "modelId": 7471,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA IV Saloon (HD)",
+                    "typeEngineName": "1.6 CVVT",
+                    "constructionIntervalStart": "2006-06-01",
+                    "constructionIntervalEnd": "2011-06-01"
+                  },
+                  {
+                    "vehicleId": 8446,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.6 CVVT",
+                    "constructionIntervalStart": "2010-10-01",
+                    "constructionIntervalEnd": "2013-02-01"
+                  },
+                  {
+                    "vehicleId": 8447,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.6 CRDi 128",
+                    "constructionIntervalStart": "2010-10-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 8448,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.6 CVVT",
+                    "constructionIntervalStart": "2010-10-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 8449,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.6 CRDi 128",
+                    "constructionIntervalStart": "2010-10-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 8450,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.6 CRDi 128",
+                    "constructionIntervalStart": "2010-10-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 9809,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2007-09-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 9810,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2006-12-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 9934,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 10609,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 11146,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.6 CRDi",
+                    "constructionIntervalStart": "2010-01-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 11147,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "1.6 CRDi",
+                    "constructionIntervalStart": "2010-01-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 15128,
+                    "modelId": 4688,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA III (XD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2000-06-01",
+                    "constructionIntervalEnd": "2006-07-01"
+                  },
+                  {
+                    "vehicleId": 15130,
+                    "modelId": 4687,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA III Saloon (XD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2000-06-01",
+                    "constructionIntervalEnd": "2006-07-01"
+                  },
+                  {
+                    "vehicleId": 15950,
+                    "modelId": 4687,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA III Saloon (XD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2000-06-01",
+                    "constructionIntervalEnd": "2006-07-01"
+                  },
+                  {
+                    "vehicleId": 15951,
+                    "modelId": 4688,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA III (XD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2000-06-01",
+                    "constructionIntervalEnd": "2006-07-01"
+                  },
+                  {
+                    "vehicleId": 18892,
+                    "modelId": 7471,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA IV Saloon (HD)",
+                    "typeEngineName": "2.0 CVVT",
+                    "constructionIntervalStart": "2006-06-01",
+                    "constructionIntervalEnd": "2010-05-01"
+                  },
+                  {
+                    "vehicleId": 19938,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2006-12-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 19939,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2006-12-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 19940,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2006-12-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 19941,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.6 CRDi 90",
+                    "constructionIntervalStart": "2006-12-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 19942,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.6 CRDi 115",
+                    "constructionIntervalStart": "2006-12-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 22493,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2007-09-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 22494,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2007-09-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 22495,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2007-09-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 22496,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.6 CRDi 90",
+                    "constructionIntervalStart": "2007-09-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 22497,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.6 CRDi 115",
+                    "constructionIntervalStart": "2007-09-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 23288,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "2.0 CRDi 140",
+                    "constructionIntervalStart": "2007-07-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 23289,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "2.0 CRDi 140",
+                    "constructionIntervalStart": "2007-09-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 23433,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 23434,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 23435,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 23436,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.6 CRDi",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 23437,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "2.0 CRDi",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 23470,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 23471,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 23472,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 23474,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.6 CRDi 90",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 23475,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.6 CRDi 115",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 23476,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "2.0 CRDi 140",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 23662,
+                    "modelId": 10192,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D (JD)",
+                    "typeEngineName": "1.4 CVVT",
+                    "constructionIntervalStart": "2012-05-01",
+                    "constructionIntervalEnd": "2018-07-01"
+                  },
+                  {
+                    "vehicleId": 25448,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 25449,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 25450,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "1.6 CRDi",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 26635,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 26636,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2007-09-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 26637,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 26970,
+                    "modelId": 7471,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA IV Saloon (HD)",
+                    "typeEngineName": "2.0 CVVT",
+                    "constructionIntervalStart": "2006-06-01",
+                    "constructionIntervalEnd": "2011-06-01"
+                  },
+                  {
+                    "vehicleId": 28120,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.4 CVVT",
+                    "constructionIntervalStart": "2010-06-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 28579,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 28580,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 28581,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.6 CRDi",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 28582,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 28583,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "1.6 CRDi",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 28584,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "2.0 CRDi",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 28585,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 29865,
+                    "modelId": 7857,
+                    "manufacturerName": "HYUNDAI (BEIJING)",
+                    "modelName": "ELANTRA / YUEDONG (HD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2008-04-01",
+                    "constructionIntervalEnd": "2009-12-01"
+                  },
+                  {
+                    "vehicleId": 29866,
+                    "modelId": 7857,
+                    "manufacturerName": "HYUNDAI (BEIJING)",
+                    "modelName": "ELANTRA / YUEDONG (HD)",
+                    "typeEngineName": "1.8",
+                    "constructionIntervalStart": "2008-04-01",
+                    "constructionIntervalEnd": "2015-12-01"
+                  },
+                  {
+                    "vehicleId": 30900,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 32462,
+                    "modelId": 8399,
+                    "manufacturerName": "HYUNDAI (BEIJING)",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2009-07-01",
+                    "constructionIntervalEnd": "2014-12-01"
+                  },
+                  {
+                    "vehicleId": 32463,
+                    "modelId": 8399,
+                    "manufacturerName": "HYUNDAI (BEIJING)",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2009-07-01",
+                    "constructionIntervalEnd": "2014-12-01"
+                  },
+                  {
+                    "vehicleId": 33176,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "1.4",
+                    "constructionIntervalStart": "2009-11-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 33359,
+                    "modelId": 8614,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO II Saloon (TD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2009-01-01",
+                    "constructionIntervalEnd": "2013-06-01"
+                  },
+                  {
+                    "vehicleId": 33360,
+                    "modelId": 8615,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO KOUP II (TD)",
+                    "typeEngineName": "2.0 CVVT",
+                    "constructionIntervalStart": "2009-01-01",
+                    "constructionIntervalEnd": "2013-06-01"
+                  },
+                  {
+                    "vehicleId": 33604,
+                    "modelId": 7857,
+                    "manufacturerName": "HYUNDAI (BEIJING)",
+                    "modelName": "ELANTRA / YUEDONG (HD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2009-11-01",
+                    "constructionIntervalEnd": "2017-12-01"
+                  },
+                  {
+                    "vehicleId": 34930,
+                    "modelId": 4847,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "SONATA VI (YF)",
+                    "typeEngineName": "2.4 GDI",
+                    "constructionIntervalStart": "2009-06-01",
+                    "constructionIntervalEnd": "2014-06-01"
+                  },
+                  {
+                    "vehicleId": 51241,
+                    "modelId": 36000,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA V Estate",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2011-09-01",
+                    "constructionIntervalEnd": null
+                  },
+                  {
+                    "vehicleId": 51562,
+                    "modelId": 34822,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA IV Estate",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2008-09-01",
+                    "constructionIntervalEnd": "2009-12-01"
+                  },
+                  {
+                    "vehicleId": 53618,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "2.0 CRDi",
+                    "constructionIntervalStart": "2007-06-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 55129,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "2.0 LPG",
+                    "constructionIntervalStart": "2009-01-01",
+                    "constructionIntervalEnd": "2009-12-01"
+                  },
+                  {
+                    "vehicleId": 55348,
+                    "modelId": 8614,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO II Saloon (TD)",
+                    "typeEngineName": "1.6 CVVT",
+                    "constructionIntervalStart": "2009-02-01",
+                    "constructionIntervalEnd": "2013-06-01"
+                  },
+                  {
+                    "vehicleId": 55349,
+                    "modelId": 8615,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO KOUP II (TD)",
+                    "typeEngineName": "1.6 CVVT",
+                    "constructionIntervalStart": "2009-10-01",
+                    "constructionIntervalEnd": "2013-06-01"
+                  },
+                  {
+                    "vehicleId": 56227,
+                    "modelId": 10597,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO II (TD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2009-01-01",
+                    "constructionIntervalEnd": "2013-12-01"
+                  },
+                  {
+                    "vehicleId": 56231,
+                    "modelId": 10597,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO II (TD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2009-02-01",
+                    "constructionIntervalEnd": "2013-10-01"
+                  },
+                  {
+                    "vehicleId": 57669,
+                    "modelId": 8614,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO II Saloon (TD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2010-01-01",
+                    "constructionIntervalEnd": "2014-02-01"
+                  },
+                  {
+                    "vehicleId": 57670,
+                    "modelId": 8614,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO II Saloon (TD)",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2010-01-01",
+                    "constructionIntervalEnd": "2013-06-01"
+                  },
+                  {
+                    "vehicleId": 58603,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "2.0 CRDi",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 58604,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "2.0 CRDi",
+                    "constructionIntervalStart": "2008-10-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 109525,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2008-09-01",
+                    "constructionIntervalEnd": "2012-11-01"
+                  },
+                  {
+                    "vehicleId": 110520,
+                    "modelId": 7471,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "ELANTRA IV Saloon (HD)",
+                    "typeEngineName": "1.6 CRDi",
+                    "constructionIntervalStart": "2005-11-01",
+                    "constructionIntervalEnd": "2011-12-01"
+                  },
+                  {
+                    "vehicleId": 111476,
+                    "modelId": 11944,
+                    "manufacturerName": "KIA",
+                    "modelName": "SHUMA Coupe",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2010-01-01",
+                    "constructionIntervalEnd": "2011-12-01"
+                  },
+                  {
+                    "vehicleId": 111477,
+                    "modelId": 11944,
+                    "manufacturerName": "KIA",
+                    "modelName": "SHUMA Coupe",
+                    "typeEngineName": "1.6",
+                    "constructionIntervalStart": "2013-07-01",
+                    "constructionIntervalEnd": "2014-12-01"
+                  },
+                  {
+                    "vehicleId": 111478,
+                    "modelId": 11944,
+                    "manufacturerName": "KIA",
+                    "modelName": "SHUMA Coupe",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2010-01-01",
+                    "constructionIntervalEnd": "2011-12-01"
+                  },
+                  {
+                    "vehicleId": 111479,
+                    "modelId": 11944,
+                    "manufacturerName": "KIA",
+                    "modelName": "SHUMA Coupe",
+                    "typeEngineName": "2.0",
+                    "constructionIntervalStart": "2013-07-01",
+                    "constructionIntervalEnd": "2014-12-01"
+                  },
+                  {
+                    "vehicleId": 114295,
+                    "modelId": 13626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO KOUP III (YD)",
+                    "typeEngineName": "2.0 MPi",
+                    "constructionIntervalStart": "2013-12-01",
+                    "constructionIntervalEnd": null
+                  },
+                  {
+                    "vehicleId": 122211,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.6 LPG",
+                    "constructionIntervalStart": "2008-01-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 122224,
+                    "modelId": 8615,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO KOUP II (TD)",
+                    "typeEngineName": "1.6 CVVT",
+                    "constructionIntervalStart": "2010-01-01",
+                    "constructionIntervalEnd": "2013-06-01"
+                  },
+                  {
+                    "vehicleId": 133890,
+                    "modelId": 8614,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO II Saloon (TD)",
+                    "typeEngineName": "2.0 CVVT",
+                    "constructionIntervalStart": "2009-07-01",
+                    "constructionIntervalEnd": "2013-06-01"
+                  },
+                  {
+                    "vehicleId": 133891,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "2.0 CRDi 140",
+                    "constructionIntervalStart": "2007-07-01",
+                    "constructionIntervalEnd": "2012-12-01"
+                  },
+                  {
+                    "vehicleId": 133892,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.6 LPG",
+                    "constructionIntervalStart": "2007-06-01",
+                    "constructionIntervalEnd": "2011-12-01"
+                  },
+                  {
+                    "vehicleId": 133893,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.4 LPG",
+                    "constructionIntervalStart": "2009-01-01",
+                    "constructionIntervalEnd": "2010-12-01"
+                  },
+                  {
+                    "vehicleId": 133894,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.4 LPG",
+                    "constructionIntervalStart": "2009-01-01",
+                    "constructionIntervalEnd": "2010-12-01"
+                  },
+                  {
+                    "vehicleId": 133895,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.6 LPG",
+                    "constructionIntervalStart": "2011-06-01",
+                    "constructionIntervalEnd": "2011-12-01"
+                  },
+                  {
+                    "vehicleId": 133900,
+                    "modelId": 5626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D Hatchback (ED)",
+                    "typeEngineName": "1.4 LPG",
+                    "constructionIntervalStart": "2011-06-01",
+                    "constructionIntervalEnd": "2012-04-01"
+                  },
+                  {
+                    "vehicleId": 133901,
+                    "modelId": 6234,
+                    "manufacturerName": "KIA",
+                    "modelName": "CEE'D SW (ED)",
+                    "typeEngineName": "1.4 LPG",
+                    "constructionIntervalStart": "2011-06-01",
+                    "constructionIntervalEnd": "2012-04-01"
+                  },
+                  {
+                    "vehicleId": 133907,
+                    "modelId": 6449,
+                    "manufacturerName": "KIA",
+                    "modelName": "PRO CEE'D (ED)",
+                    "typeEngineName": "1.6 CVVT",
+                    "constructionIntervalStart": "2008-02-01",
+                    "constructionIntervalEnd": "2012-09-01"
+                  },
+                  {
+                    "vehicleId": 134591,
+                    "modelId": 13626,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO KOUP III (YD)",
+                    "typeEngineName": "2.0 CVVT",
+                    "constructionIntervalStart": "2016-03-01",
+                    "constructionIntervalEnd": null
+                  },
+                  {
+                    "vehicleId": 138409,
+                    "modelId": 8614,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO II Saloon (TD)",
+                    "typeEngineName": "1.6 CVVT",
+                    "constructionIntervalStart": "2013-05-01",
+                    "constructionIntervalEnd": "2014-02-01"
+                  },
+                  {
+                    "vehicleId": 138721,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.4 LPG",
+                    "constructionIntervalStart": "2009-01-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 138727,
+                    "modelId": 6985,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 Estate (FD)",
+                    "typeEngineName": "1.4 LPG",
+                    "constructionIntervalStart": "2009-11-01",
+                    "constructionIntervalEnd": "2012-06-01"
+                  },
+                  {
+                    "vehicleId": 138728,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "1.6 CRDi VGT",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 144500,
+                    "modelId": 6442,
+                    "manufacturerName": "HYUNDAI",
+                    "modelName": "i30 (FD)",
+                    "typeEngineName": "LPG",
+                    "constructionIntervalStart": "2007-10-01",
+                    "constructionIntervalEnd": "2011-11-01"
+                  },
+                  {
+                    "vehicleId": 145560,
+                    "modelId": 8614,
+                    "manufacturerName": "KIA",
+                    "modelName": "CERATO II Saloon (TD)",
+                    "typeEngineName": "VGT",
+                    "constructionIntervalStart": "2009-01-01",
+                    "constructionIntervalEnd": "2013-06-01"
+                  },
+                  {
+                    "vehicleId": 147300,
+                    "modelId": 7857,
+                    "manufacturerName": "HYUNDAI (BEIJING)",
+                    "modelName": "ELANTRA / YUEDONG (HD)",
+                    "typeEngineName": "LPG",
+                    "constructionIntervalStart": "2016-05-01",
+                    "constructionIntervalEnd": null
+                  }
+                ]
+              }
+            ]
+          }

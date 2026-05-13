@@ -1,0 +1,2818 @@
+info:
+  name: Selecting the OEM parts numbers for the Vehicle modification and text description of the product group
+  type: http
+  seq: 15
+
+http:
+  method: GET
+  url: "{{base_url}}/articles-oem/selecting-oem-parts-vehicle-modification-description-product-group/type-id/1/vehicle-id/1026/lang-id/4/search-param/filter"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles-oem/selecting-oem-parts-vehicle-modification-description-product-group/type-id/1/vehicle-id/1026/lang-id/4/search-param/filter"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 08:04:23 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 08:04:23 GMT
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: vary
+          value: Accept-Encoding
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19967"
+        - name: x-ratelimit-requests-reset
+          value: "2535229"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: fd910b95b73ac0ce8e83f62678035b81db87792c67b2b1ed6d57f4ba786109fa
+      body:
+        type: json
+        data: |-
+          [
+            {
+              "articleOemNo": "00834126",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "013272719",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "0834126",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "0834132",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "0834189",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "13272719",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "13272719000",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "13301777",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "13301785",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "1808059",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "1808061",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "1808524",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "42500674",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "55355096",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "650017",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "650181",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "650231",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "834126",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "834132",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "834157",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "834189",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "835626",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "860134",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "9196120",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "9196121",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "93193036",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "95523264",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "P13272719",
+              "articleProductName": "Air Filter"
+            },
+            {
+              "articleOemNo": "0650018",
+              "articleProductName": "Cap, oil filter housing"
+            },
+            {
+              "articleOemNo": "55565961",
+              "articleProductName": "Cap, oil filter housing"
+            },
+            {
+              "articleOemNo": "650018",
+              "articleProductName": "Cap, oil filter housing"
+            },
+            {
+              "articleOemNo": "860011",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "93165209",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "93165554",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "93165555",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "93165562",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "93165611",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "93165612",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "95527878",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "95527879",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "95527880",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "95527881",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "95527882",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "95599581",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "DEXOS2",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "GMLLB025",
+              "articleProductName": "Engine Oil"
+            },
+            {
+              "articleOemNo": "013117292",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "013122587",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "013161902",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "013179060",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "013204107",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "01808012",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "01808617",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "01808619",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "01808624",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "032026117",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "04708795",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "04807214",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "055702456",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "05834071",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0650181",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "06808601",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "06808622",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "06808623",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0813035",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0813036",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0813037",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0813040",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0813042",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0813043",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0813044",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0813569",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "08135690",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0818012",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0818020",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0818021",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0818025",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0818032",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0834732",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0834736",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0835630",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0860134",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "09201441",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "093179235",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "093179236",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "093181377",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "093186524",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "093186525",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "095528289",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "096816473",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0A22001500",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "0A22002100",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "13117292",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "13122587",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "13161902",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "13179060",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "13204107",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "1808012",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "1808617",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "1808619",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "1808624",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "32026117",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "4708795",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "4807214",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "55702456",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "5834071",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "650181",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "6808601",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "6808622",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "6808623",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "813035",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "813036",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "813037",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "813040",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "813042",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "813043",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "813044",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "813569",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "8135690",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "818012",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "818020",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "818021",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "818025",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "818032",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "834732",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "834736",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "835630",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "860134",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "9201441",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "93179235",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "93179236",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "93181377",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "93186524",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "93186525",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "95528289",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "96816473",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "A22001500",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "A22002100",
+              "articleProductName": "Filter Set"
+            },
+            {
+              "articleOemNo": "013271190",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "013271191",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "01808059",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "01808061",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "01808246",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "01808524",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "052420930",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "052425938",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "09536931",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "095369731",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "095527473",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13175553",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13271121",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13271190",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13271191",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13271192",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13356914",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13356916",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13503675",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13503677",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "13508023",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1684471080",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1718044",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1718046",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1808020",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1808059",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1808061",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1808246",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1808254",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1808524",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1808524A",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "1808610",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "22753219",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "332766591",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "42666227",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "4406452",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "4423887",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "4423888",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "4803883",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "4819126",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "5240930",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "52420930",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "52420938",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "52425938",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "6802005",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "6808607",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "90520689",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "9121627",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95152912",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "9536931",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95369731",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95514381",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95514383",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95519312",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95519313",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95527473",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95527473PLUS",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95528460",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "95599725",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "EC13271190",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "EC13271191",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "J13271190",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "J13271191",
+              "articleProductName": "Filter, cabin air"
+            },
+            {
+              "articleOemNo": "013263262",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "05818085",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "0813067",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "13244294",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "13251276",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "13263262",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "4406453",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "4423888",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "5818085",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "813067",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "818000",
+              "articleProductName": "Fuel Filter"
+            },
+            {
+              "articleOemNo": "0835950",
+              "articleProductName": "Holder, air filter housing"
+            },
+            {
+              "articleOemNo": "0835951",
+              "articleProductName": "Holder, air filter housing"
+            },
+            {
+              "articleOemNo": "024274649",
+              "articleProductName": "Housing lid, hydraulic filter (automatic transmission)"
+            },
+            {
+              "articleOemNo": "24274649",
+              "articleProductName": "Housing lid, hydraulic filter (automatic transmission)"
+            },
+            {
+              "articleOemNo": "0834126",
+              "articleProductName": "Housing, air filter"
+            },
+            {
+              "articleOemNo": "055220875",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "055272041",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "055273041",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "055565958",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "055568113",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "055577032",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "055577034",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "055578737",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "055595532",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "0650016",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "0650060",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "0650062",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "0650066",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "0650067",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "0650184",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "0650185",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "0650358",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "1660079J80",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55208626",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55220875",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55272041",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55273041",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55565958",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55568113",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55577032",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55577034",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55578737",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55578739",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55595532",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "55595533",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "650016",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "650060",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "650062",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "650066",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "650067",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "650160",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "650184",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "650185",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "650358",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "93191745",
+              "articleProductName": "Housing, oil filter"
+            },
+            {
+              "articleOemNo": "24051192",
+              "articleProductName": "Hydraulic Filter, automatic transmission"
+            },
+            {
+              "articleOemNo": "24274649",
+              "articleProductName": "Hydraulic Filter, automatic transmission"
+            },
+            {
+              "articleOemNo": "855403",
+              "articleProductName": "Mounting Kit, soot/particulate filter"
+            },
+            {
+              "articleOemNo": "855490",
+              "articleProductName": "Mounting Kit, soot/particulate filter"
+            },
+            {
+              "articleOemNo": "855531",
+              "articleProductName": "Mounting Kit, soot/particulate filter"
+            },
+            {
+              "articleOemNo": "00650017",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "00650061",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "00650181",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "0071751128",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "00860134",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "055565960",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "055577033",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "0650017",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "0650061",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "0650181",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "0650221",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "0650231",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "0650297",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "0860134",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "095517794",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "095528278",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "1109CJ",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "1651079J60",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "1724214",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "55565960",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "55577033",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "55595538",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "620231",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "650017",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "650061",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "650181",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "650221",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "650231",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "650297",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "860134",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "93167122",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "93191747",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "93195463",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "93195862",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "95517794",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "95528278",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "EC93195862",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "FH1142",
+              "articleProductName": "Oil Filter"
+            },
+            {
+              "articleOemNo": "0650184",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55208626",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55220875",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55273041",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55565958",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55565961",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55568113",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55577032",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55577034",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55578737",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55578739",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55595532",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "55595533",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "650016",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "6500160",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "650060",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "650062",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "6500620",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "650066",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "6500660",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "650067",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "650160",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "650184",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "6501840",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "650185",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "93191745",
+              "articleProductName": "Oil filter module"
+            },
+            {
+              "articleOemNo": "0656088",
+              "articleProductName": "Oil Separator, crankcase ventilation"
+            },
+            {
+              "articleOemNo": "0656179",
+              "articleProductName": "Oil Separator, crankcase ventilation"
+            },
+            {
+              "articleOemNo": "0656548",
+              "articleProductName": "Oil Separator, crankcase ventilation"
+            },
+            {
+              "articleOemNo": "55567249",
+              "articleProductName": "Oil Separator, crankcase ventilation"
+            },
+            {
+              "articleOemNo": "55570312",
+              "articleProductName": "Oil Separator, crankcase ventilation"
+            },
+            {
+              "articleOemNo": "55575980",
+              "articleProductName": "Oil Separator, crankcase ventilation"
+            },
+            {
+              "articleOemNo": "656088",
+              "articleProductName": "Oil Separator, crankcase ventilation"
+            },
+            {
+              "articleOemNo": "656179",
+              "articleProductName": "Oil Separator, crankcase ventilation"
+            },
+            {
+              "articleOemNo": "656548",
+              "articleProductName": "Oil Separator, crankcase ventilation"
+            },
+            {
+              "articleOemNo": "0854470",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "0854527",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "0854639",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "0858014",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13161842",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13161844",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13207697",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13210777",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13216985",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13220794",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13220795",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13227508",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13229522",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13230312",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13231772",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13243546",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13243547",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13243548",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13247381",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13253519",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13253540",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13253541",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13253542",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13262122",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13263399",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13263406",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13278266",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13329570",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13329575",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13335179",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13335180",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13343954",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13382669",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13397897",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "13431849",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "1608625",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "22935308",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "24461726",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "24461727",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "25056976",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "25100507",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "25143762",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "25145280",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "25950869",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "25970339",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "3299268",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "39031992",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "39032003",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4406461",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4406513",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4407951",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4411733",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4417152",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4417156",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4417157",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4417232",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4417657",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4417658",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4418719",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4419026",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4419443",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4420793",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4421930",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4423574",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4423736",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4424129",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4424274",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4430215",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4502867",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4502868",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4502873",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4700598",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4709024",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4709026",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4709268",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4709329",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4709330",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4711619",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4805946",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4813964",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "4818364",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "53187620",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55352160",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55352161",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55353179",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55353943",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55556946",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55557816",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55557838",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55558594",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55559191",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55559638",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55559956",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55561054",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55562315",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55562440",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55562912",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55563183",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55564446",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55564516",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55571009",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55572066",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55572175",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55573033",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55574237",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55574666",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55575365",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55575366",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "55596551",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5850140",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5850154",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5850174",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5850177",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5850213",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5852199",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5852308",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854207",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854232",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854236",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854275",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854293",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854296",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854306",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854307",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854310",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854311",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854318",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854319",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854362",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854370",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854412",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854413",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854427",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854437",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854439",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854443",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854444",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854450",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854452",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "5854471",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "6801641",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "849238",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "849241",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "849682",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850106",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850114",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850182",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850255",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850260",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850352",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850354",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850389",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850445",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850682",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "850798",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "852510",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "852524",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "852678",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "852680",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "852682",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "852684",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854078",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854079",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854411",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854422",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854444",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854471",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854472",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854516",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854517",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854548",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854550",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854570",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854573",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854605",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854632",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854643",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854647",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854703",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854710",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854716",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "854741",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855011",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855026",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855083",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855084",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855142",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855164",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855236",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855237",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855240",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855271",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855272",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855273",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855403",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855480",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855520",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855521",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855522",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855531",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855558",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855627",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855659",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855665",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855666",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855667",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855669",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "855677",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "858014",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "858019",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "858062",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "858143",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "862117",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "865031",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "90145263",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "90467319",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "90467563",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "90502760",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "90510444",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "90573861",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "9192851",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "9192873",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93161997",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93168446",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93168450",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93168451",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93168452",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93168494",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93173910",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93181969",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93189532",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93190065",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93193534",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93193865",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93193867",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93194119",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93194217",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93194218",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93195746",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93197379",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93197381",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93197382",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93197523",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93197534",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93365216",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93450039",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93455392",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93854306",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93857636",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93857808",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93857917",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93861026",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "93865518",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95437535",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95507080",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95507232",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95507978",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95508142",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95509192",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95510574",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95510575",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95510576",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95510577",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95510611",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95511501",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95511502",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95511503",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95512943",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95514292",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95514418",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95514700",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95515293",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95515310",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95515325",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95515617",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95518873",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95518932",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95519144",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95520256",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95520819",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95520821",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95521382",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95521383",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95521449",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95523162",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95524055",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95524246",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95526824",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95527679",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "95527680",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "96946888",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1120012",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1120049",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1120158",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620000",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620034",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620081",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620089",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620091",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620097",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620127",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620195",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620244",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R1620250",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "R25145280",
+              "articleProductName": "Soot/Particulate Filter Cleaning"
+            },
+            {
+              "articleOemNo": "00855403",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "00855531",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "11094436",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "11102751",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "11516076",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "11546365",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "11612078",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "13255811",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "2064149",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "2064195",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "2064814",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "2066015",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "2066102",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "2066156",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "2066915",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "2319533",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "4404536",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "4411725",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "4415867",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "55555775",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "55561215",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "55562315",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "55562315KIT",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "55566094",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "55574666",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "55580193",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "55580837",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "5854472",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "5854986",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "66673426",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "66685777",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "850838",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "850942",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "854639",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "854906",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "855403",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "855531",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "863068",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "9112536",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "93183589",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "95515293",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "95526824",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            },
+            {
+              "articleOemNo": "96642",
+              "articleProductName": "Soot/Particulate Filter, exhaust system"
+            }
+          ]

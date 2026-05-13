@@ -1,0 +1,27 @@
+meta {
+  name: Get Expense Claim Types
+  type: http
+  seq: 6
+}
+
+post {
+  url: {{BASE_API}}.home_features.expense_claim.expense_claim.get_expense_claim_types
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: token 1d256b1478ea3f9:9d2466455689ffd
+}
+
+body:json {
+  {
+      "json_data": {
+  
+      }
+  }
+}
+
+settings {
+  encodeUrl: true
+}

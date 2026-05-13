@@ -1,0 +1,292 @@
+info:
+  name: Get all Langs
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: https://auto-parts-catalog.p.rapidapi.com/languages/list
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: https://auto-parts-catalog.p.rapidapi.com/languages/list
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Wed, 22 Apr 2026 06:19:26 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Wed, 22 Apr 2026 06:19:26 GMT
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: vary
+          value: Accept-Encoding
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-ratelimit-requests-limit
+          value: "100"
+        - name: x-ratelimit-requests-remaining
+          value: "88"
+        - name: x-ratelimit-requests-reset
+          value: "2542469"
+        - name: x-ratelimit-rapid-free-plans-hard-limit-limit
+          value: "500000"
+        - name: x-ratelimit-rapid-free-plans-hard-limit-remaining
+          value: "499988"
+        - name: x-ratelimit-rapid-free-plans-hard-limit-reset
+          value: "2542469"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 8bfe9fd9ed5d0eb3696753ca5e10f5dd730f5e71d83e31392084ee607ce8692f
+      body:
+        type: json
+        data: |-
+          [
+            {
+              "lngId": "1",
+              "lngIso2": "de",
+              "lngDescription": "Deutsch"
+            },
+            {
+              "lngId": "4",
+              "lngIso2": "en",
+              "lngDescription": "English (GB)"
+            },
+            {
+              "lngId": "6",
+              "lngIso2": "fr",
+              "lngDescription": "Français"
+            },
+            {
+              "lngId": "7",
+              "lngIso2": "it",
+              "lngDescription": "Italiano"
+            },
+            {
+              "lngId": "8",
+              "lngIso2": "es",
+              "lngDescription": "Español"
+            },
+            {
+              "lngId": "9",
+              "lngIso2": "nl",
+              "lngDescription": "Nederlands"
+            },
+            {
+              "lngId": "10",
+              "lngIso2": "da",
+              "lngDescription": "Dansk"
+            },
+            {
+              "lngId": "11",
+              "lngIso2": "sv",
+              "lngDescription": "Svenska"
+            },
+            {
+              "lngId": "12",
+              "lngIso2": "no",
+              "lngDescription": "Norsk"
+            },
+            {
+              "lngId": "13",
+              "lngIso2": "fi",
+              "lngDescription": "Suomi"
+            },
+            {
+              "lngId": "14",
+              "lngIso2": "hu",
+              "lngDescription": "Magyar"
+            },
+            {
+              "lngId": "15",
+              "lngIso2": "pt",
+              "lngDescription": "Português"
+            },
+            {
+              "lngId": "16",
+              "lngIso2": "ru",
+              "lngDescription": "русский"
+            },
+            {
+              "lngId": "17",
+              "lngIso2": "sk",
+              "lngDescription": "slovenčina"
+            },
+            {
+              "lngId": "18",
+              "lngIso2": "cs",
+              "lngDescription": "čeština"
+            },
+            {
+              "lngId": "19",
+              "lngIso2": "pl",
+              "lngDescription": "polski"
+            },
+            {
+              "lngId": "20",
+              "lngIso2": "el",
+              "lngDescription": "Ελληvικά"
+            },
+            {
+              "lngId": "21",
+              "lngIso2": "ro",
+              "lngDescription": "Română"
+            },
+            {
+              "lngId": "23",
+              "lngIso2": "tr",
+              "lngDescription": "Türkçe"
+            },
+            {
+              "lngId": "24",
+              "lngIso2": "hr",
+              "lngDescription": "Hrvatski"
+            },
+            {
+              "lngId": "25",
+              "lngIso2": "sr",
+              "lngDescription": "Srpski"
+            },
+            {
+              "lngId": "31",
+              "lngIso2": "zh",
+              "lngDescription": "中文（简体）"
+            },
+            {
+              "lngId": "32",
+              "lngIso2": "bg",
+              "lngDescription": "Български"
+            },
+            {
+              "lngId": "33",
+              "lngIso2": "lv",
+              "lngDescription": "Latviešu"
+            },
+            {
+              "lngId": "34",
+              "lngIso2": "lt",
+              "lngDescription": "Lietuvių"
+            },
+            {
+              "lngId": "35",
+              "lngIso2": "et",
+              "lngDescription": "Eesti"
+            },
+            {
+              "lngId": "36",
+              "lngIso2": "sl",
+              "lngDescription": "Slovenski"
+            },
+            {
+              "lngId": "37",
+              "lngIso2": "qa",
+              "lngDescription": "English (USA)"
+            },
+            {
+              "lngId": "38",
+              "lngIso2": "qb",
+              "lngDescription": "English (AUS)"
+            },
+            {
+              "lngId": "40",
+              "lngIso2": "qc",
+              "lngDescription": "português (BR)"
+            },
+            {
+              "lngId": "41",
+              "lngIso2": "ja",
+              "lngDescription": "日本語"
+            },
+            {
+              "lngId": "42",
+              "lngIso2": "ar",
+              "lngDescription": "عربي"
+            },
+            {
+              "lngId": "43",
+              "lngIso2": "he",
+              "lngDescription": "עברית"
+            },
+            {
+              "lngId": "44",
+              "lngIso2": "qd",
+              "lngDescription": "Español (MEX)"
+            },
+            {
+              "lngId": "45",
+              "lngIso2": "th",
+              "lngDescription": "ภาษาไทย (ประเทศไทย)"
+            },
+            {
+              "lngId": "46",
+              "lngIso2": "ko",
+              "lngDescription": "한국어"
+            },
+            {
+              "lngId": "47",
+              "lngIso2": "ms",
+              "lngDescription": "Bahasa Melayu"
+            },
+            {
+              "lngId": "48",
+              "lngIso2": "uk",
+              "lngDescription": "Українська"
+            },
+            {
+              "lngId": "49",
+              "lngIso2": "vi",
+              "lngDescription": "Tiếng việt"
+            },
+            {
+              "lngId": "50",
+              "lngIso2": "qe",
+              "lngDescription": "中文（繁體）"
+            },
+            {
+              "lngId": "51",
+              "lngIso2": "id",
+              "lngDescription": "Bahasa Indonesia"
+            },
+            {
+              "lngId": "255",
+              "lngIso2": null,
+              "lngDescription": "Universal"
+            }
+          ]

@@ -1,0 +1,51 @@
+info:
+  name: Upload File
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{BASE_API}}.home_features.doc_hub.index.upload_file"
+  headers:
+    - name: Cache-Control
+      value: no-cache
+    - name: Postman-Token
+      value: <calculated when request is sent>
+    - name: Content-Type
+      value: application/json
+    - name: Content-Length
+      value: <calculated when request is sent>
+    - name: Host
+      value: <calculated when request is sent>
+    - name: User-Agent
+      value: PostmanRuntime/7.39.1
+    - name: Accept
+      value: "*/*"
+    - name: Accept-Encoding
+      value: gzip, deflate, br
+    - name: Connection
+      value: keep-alive
+    - name: Authorization
+      value: "{{auth_token}}"
+  body:
+    type: multipart-form
+    data:
+      - name: folder
+        type: text
+        value: Home/DocHub/user@gmail.com/Pictures
+      - name: file
+        type: file
+        value:
+          - /home/ub/splash_screen.png
+      - name: file
+        type: file
+        value:
+          - /home/ub/engine-oil-store.jpg
+        disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

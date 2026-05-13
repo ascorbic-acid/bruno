@@ -1,0 +1,9 @@
+name: main
+variables:
+  - name: api_key
+    value: 52fe5d6a9emsh58e3a0cced919d7p1c69c2jsn9e3889494cee
+    disabled: true
+  - name: api_key
+    value: 83a9c67f90mshcb3aed9a4045a6fp1be717jsnf8969ecbc2e7
+  - name: base_url
+    value: https://auto-parts-catalog.p.rapidapi.com

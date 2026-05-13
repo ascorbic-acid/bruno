@@ -1,0 +1,379 @@
+info:
+  name: Get Article Cross-Reference by Article ID
+  type: http
+  seq: 8
+
+http:
+  method: GET
+  url: "{{base_url}}/artlookup/select-article-cross-references/article-id/1878343/lang-id/4"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/artlookup/select-article-cross-references/article-id/1878343/lang-id/4"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 08:18:01 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: expires
+          value: Thu, 23 Apr 2026 08:18:01 GMT
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: vary
+          value: Accept-Encoding
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19960"
+        - name: x-ratelimit-requests-reset
+          value: "2534411"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 93a88a8c444a6dd06be7f8d7ff5a8176322b7bf2e0cd1f00176a72c14fd1d9be
+      body:
+        type: json
+        data: |-
+          {
+            "countArticles": 29,
+            "articles": [
+              {
+                "articleId": 2558558,
+                "articleNo": "300641",
+                "supplierName": "LÖBRO",
+                "supplierId": 56,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "d8ae6f3cbdbc29f2b8e668a6261a18d9634242bc.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/56/d8ae6f3cbdbc29f2b8e668a6261a18d9634242bc.webp"
+              },
+              {
+                "articleId": 3233222,
+                "articleNo": "4155T",
+                "supplierName": "DA SILVA",
+                "supplierId": 332,
+                "articleProductName": "Drive Shaft DA SILVA",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "0bffd03b4b704a4f1d373c29e47fb9a5f4c73a83.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/332/0bffd03b4b704a4f1d373c29e47fb9a5f4c73a83.webp"
+              },
+              {
+                "articleId": null,
+                "articleNo": "T454",
+                "supplierName": "SPIDAN",
+                "supplierId": 1,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "d8ae6f3cbdbc29f2b8e668a6261a18d9634242bc.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/1/d8ae6f3cbdbc29f2b8e668a6261a18d9634242bc.webp"
+              },
+              {
+                "articleId": 492388,
+                "articleNo": "051ST86",
+                "supplierName": "STARTCAR",
+                "supplierId": 6971,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c1fe0c85846afaf68d45358ce522b105ebc30dd0.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6971/c1fe0c85846afaf68d45358ce522b105ebc30dd0.webp"
+              },
+              {
+                "articleId": 1322580,
+                "articleNo": "13D0648",
+                "supplierName": "RIDEX",
+                "supplierId": 6358,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "5076cf930dd60f34d5b178dd928ce116361ebdbf.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6358/5076cf930dd60f34d5b178dd928ce116361ebdbf.webp"
+              },
+              {
+                "articleId": 1560087,
+                "articleNo": "17-1092",
+                "supplierName": "METELLI",
+                "supplierId": 121,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "BMP",
+                "articleMediaFileName": "226b2ed2058ebc1dd700223a79ca7164dd51ccdd.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/121/226b2ed2058ebc1dd700223a79ca7164dd51ccdd.webp"
+              },
+              {
+                "articleId": 1885210,
+                "articleNo": "205003",
+                "supplierName": "GSP",
+                "supplierId": 373,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "b7c1225e15b74df19d3a1bb4449749f19488ac26.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/373/b7c1225e15b74df19d3a1bb4449749f19488ac26.webp"
+              },
+              {
+                "articleId": 2428747,
+                "articleNo": "290132",
+                "supplierName": "CDX",
+                "supplierId": 318,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "962625be30d410a0e6cc6a23f16ad3591256608b.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/318/962625be30d410a0e6cc6a23f16ad3591256608b.webp"
+              },
+              {
+                "articleId": 2529574,
+                "articleNo": "30-0109",
+                "supplierName": "TrakMotive",
+                "supplierId": 4472,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "a97bde106e592f72f463794c1fb0da51391f5a5e.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4472/a97bde106e592f72f463794c1fb0da51391f5a5e.webp"
+              },
+              {
+                "articleId": 2771488,
+                "articleNo": "33-2326",
+                "supplierName": "IPD",
+                "supplierId": 262,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 3556804,
+                "articleNo": "501511",
+                "supplierName": "NK",
+                "supplierId": 127,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "145c3ac30d1a5bb557c0300fa19db47588724e54.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/127/145c3ac30d1a5bb557c0300fa19db47588724e54.webp"
+              },
+              {
+                "articleId": 4218871,
+                "articleNo": "655-1092",
+                "supplierName": "CIFAM",
+                "supplierId": 311,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "BMP",
+                "articleMediaFileName": "226b2ed2058ebc1dd700223a79ca7164dd51ccdd.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/311/226b2ed2058ebc1dd700223a79ca7164dd51ccdd.webp"
+              },
+              {
+                "articleId": 5892228,
+                "articleNo": "B1103",
+                "supplierName": "SNRA",
+                "supplierId": 408,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "452d569f6808625d9799048bfc7b46ae683bd162.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/408/452d569f6808625d9799048bfc7b46ae683bd162.webp"
+              },
+              {
+                "articleId": 6034084,
+                "articleNo": "BM103",
+                "supplierName": "SERA",
+                "supplierId": 4811,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "6c483f358870c1178664207a7e1dcc6a819de02c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4811/6c483f358870c1178664207a7e1dcc6a819de02c.webp"
+              },
+              {
+                "articleId": 6034201,
+                "articleNo": "BM105LR",
+                "supplierName": "SHAFTEC",
+                "supplierId": 4607,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "187da702a8d6b5ed523c49737af204abc7ba772a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4607/187da702a8d6b5ed523c49737af204abc7ba772a.webp"
+              },
+              {
+                "articleId": 6142461,
+                "articleNo": "BW3008",
+                "supplierName": "GENERAL RICAMBI",
+                "supplierId": 316,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "1c612e93699bdd8c38ac0512d7acd184aa731683.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/316/1c612e93699bdd8c38ac0512d7acd184aa731683.webp"
+              },
+              {
+                "articleId": 6522933,
+                "articleNo": "DA55016",
+                "supplierName": "ERA Benelux",
+                "supplierId": 224,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "43c28dab79bef212ca871e3af43b29e22bc24118.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/224/43c28dab79bef212ca871e3af43b29e22bc24118.webp"
+              },
+              {
+                "articleId": 6634347,
+                "articleNo": "DP2110.10.0101",
+                "supplierName": "Dr!ve+",
+                "supplierId": 4948,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "2f497b9745b0312b8b946a4fcc948f69c21cf701.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4948/2f497b9745b0312b8b946a4fcc948f69c21cf701.webp"
+              },
+              {
+                "articleId": 6662742,
+                "articleNo": "DS60097",
+                "supplierName": "LPR",
+                "supplierId": 197,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c2d135e5962f6936951771a89f418fa3ef4f438c.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/197/c2d135e5962f6936951771a89f418fa3ef4f438c.webp"
+              },
+              {
+                "articleId": 6662743,
+                "articleNo": "DS60097",
+                "supplierName": "SAMKO",
+                "supplierId": 343,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "183abad47e45ff338bd28139a0d0c83e330d3471.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/343/183abad47e45ff338bd28139a0d0c83e330d3471.webp"
+              },
+              {
+                "articleId": 7179008,
+                "articleNo": "G300109",
+                "supplierName": "AUTOTEAM",
+                "supplierId": 4464,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "bbb6859d53767683d57bbecb45ddbfe84e168526.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4464/bbb6859d53767683d57bbecb45ddbfe84e168526.webp"
+              },
+              {
+                "articleId": 7368312,
+                "articleNo": "GSP-205003",
+                "supplierName": "MDR",
+                "supplierId": 4773,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "a977d3ef3fef6d8bc8d60b17f53e3d029899bb80.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4773/a977d3ef3fef6d8bc8d60b17f53e3d029899bb80.webp"
+              },
+              {
+                "articleId": 8580101,
+                "articleNo": "PNG70094",
+                "supplierName": "POINT GEAR",
+                "supplierId": 6381,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": null,
+                "articleMediaFileName": null,
+                "s3image": null
+              },
+              {
+                "articleId": 9067356,
+                "articleNo": "SKDS-0210680",
+                "supplierName": "Stark",
+                "supplierId": 6357,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "b9eca8feb545a32ad4320eac4d03c3033f798a43.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/6357/b9eca8feb545a32ad4320eac4d03c3033f798a43.webp"
+              },
+              {
+                "articleId": 9344516,
+                "articleNo": "T68051",
+                "supplierName": "EAI",
+                "supplierId": 391,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "c0d76582749b73e3231f755959746efa817586ae.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/391/c0d76582749b73e3231f755959746efa817586ae.webp"
+              },
+              {
+                "articleId": 11247130,
+                "articleNo": "FDS3595",
+                "supplierName": "FRIESEN",
+                "supplierId": 87,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPG",
+                "articleMediaFileName": "5c66adab730e23f8e47da8e8313b3558065118a6.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/87/5c66adab730e23f8e47da8e8313b3558065118a6.webp"
+              },
+              {
+                "articleId": 50107251,
+                "articleNo": "TBW4002N",
+                "supplierName": "INDECO",
+                "supplierId": 5639,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "037096c5b43dd8752a5e2a1ba8c9fbbd46522e86.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/5639/037096c5b43dd8752a5e2a1ba8c9fbbd46522e86.webp"
+              },
+              {
+                "articleId": 54971572,
+                "articleNo": "TBW4002",
+                "supplierName": "INDECO",
+                "supplierId": 5639,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "037096c5b43dd8752a5e2a1ba8c9fbbd46522e86.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/5639/037096c5b43dd8752a5e2a1ba8c9fbbd46522e86.webp"
+              },
+              {
+                "articleId": 72124395,
+                "articleNo": "BM105LRSF",
+                "supplierName": "SHAFTEC",
+                "supplierId": 4607,
+                "articleProductName": "Drive Shaft",
+                "articleMediaType": "JPEG",
+                "articleMediaFileName": "187da702a8d6b5ed523c49737af204abc7ba772a.webp",
+                "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/4607/187da702a8d6b5ed523c49737af204abc7ba772a.webp"
+              }
+            ]
+          }

@@ -1,0 +1,122 @@
+info:
+  name: Type IDs
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/types/list-vehicles-type"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/types/list-vehicles-type"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Sun, 26 Apr 2026 07:40:13 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Sun, 26 Apr 2026 07:40:13 GMT
+        - name: set-cookie
+          value: PHPSESSID=pqpp24g7iie07v93h1lmtmnscf; path=/; httponly; samesite=lax
+        - name: vary
+          value: Accept-Encoding
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19854"
+        - name: x-ratelimit-requests-reset
+          value: "2277479"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: f4083dc105ca688e2ff9b1ceea3fbfe4718002c8a72f725afeda176801fe47df
+      body:
+        type: json
+        data: |-
+          [
+            {
+              "id": 1,
+              "vehicleType": "PC"
+            },
+            {
+              "id": 2,
+              "vehicleType": "CV"
+            },
+            {
+              "id": 3,
+              "vehicleType": "Motorcycle"
+            },
+            {
+              "id": 4,
+              "vehicleType": "LCV"
+            },
+            {
+              "id": 5,
+              "vehicleType": "DriverCab"
+            },
+            {
+              "id": 6,
+              "vehicleType": "Axle"
+            },
+            {
+              "id": 7,
+              "vehicleType": "Engine"
+            },
+            {
+              "id": 8,
+              "vehicleType": "Bus"
+            },
+            {
+              "id": 9,
+              "vehicleType": "Aftermarket"
+            },
+            {
+              "id": 10,
+              "vehicleType": "Tractor"
+            },
+            {
+              "id": 11,
+              "vehicleType": "Virtual OEM"
+            }
+          ]

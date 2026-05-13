@@ -1,0 +1,8 @@
+name: Staff L
+variables:
+  - name: BASE_API
+    value: http://staff.local:8000/api/method/etms_dochub_backend
+  - name: TEST_USER
+    value: staff_emp01@ebkar.ly
+  - name: auth_token
+    value: token 1d256b1478ea3f9:9d2466455689ffd

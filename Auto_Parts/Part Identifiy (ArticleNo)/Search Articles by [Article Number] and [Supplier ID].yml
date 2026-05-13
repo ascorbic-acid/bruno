@@ -1,0 +1,99 @@
+info:
+  name: Search Articles by [Article Number] and [Supplier ID]
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/articles/search-by-articles-no-supplier-id?langId=4&supplierId=4&articleNo=C%202029"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  params:
+    - name: langId
+      value: "4"
+      type: query
+    - name: supplierId
+      value: "4"
+      type: query
+    - name: articleNo
+      value: C%202029
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/search-by-articles-no-supplier-id?langId=4&supplierId=4&articleNo=C%202029"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+      params:
+        - name: langId
+          value: "4"
+          type: query
+        - name: supplierId
+          value: "4"
+          type: query
+        - name: articleNo
+          value: C%202029
+          type: query
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 08:36:01 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: expires
+          value: Thu, 23 Apr 2026 08:36:01 GMT
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: vary
+          value: Accept-Encoding
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19946"
+        - name: x-ratelimit-requests-reset
+          value: "2533331"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: fd6d80019a025a55495af4f9e1370adffb6b4f387a8aa070e712a9df7a4cb894
+      body:
+        type: json
+        data: |-
+          {
+            "articleNo": "C%202029",
+            "countArticles": null,
+            "articles": null
+          }

@@ -1,0 +1,145 @@
+info:
+  name: List of parts for article id
+  type: http
+  seq: 20
+
+http:
+  method: GET
+  url: "{{base_url}}/articles/list-of-parts-for-article/article-id/344/lang-id/4/country-filter-id/63"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/list-of-parts-for-article/article-id/344/lang-id/4/country-filter-id/63"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 07:57:24 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 07:57:24 GMT
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: vary
+          value: Accept-Encoding
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19972"
+        - name: x-ratelimit-requests-reset
+          value: "2535648"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: e240c64765ec33718d22d22ebd58dd2bece2ddddb5905b373877037388d59dcf
+      body:
+        type: json
+        data: |-
+          {
+            "countArticles": 7,
+            "articles": [
+              {
+                "articleNo": "1 000 301 056",
+                "articleStatus": "no longer deliverable by the manufacturer",
+                "articleProductName": "Bush, starter shaft",
+                "articleCriteria": null,
+                "quantity": 1,
+                "orderInList": 1
+              },
+              {
+                "articleNo": "1 000 301 106",
+                "articleStatus": "Normal",
+                "articleProductName": "Bush, starter shaft",
+                "articleCriteria": null,
+                "quantity": 2,
+                "orderInList": 2
+              },
+              {
+                "articleNo": "1 001 933 111",
+                "articleStatus": "Normal",
+                "articleProductName": "Engagement Lever, starter",
+                "articleCriteria": null,
+                "quantity": 1,
+                "orderInList": 3
+              },
+              {
+                "articleNo": "1 004 011 085",
+                "articleStatus": "no longer deliverable by the manufacturer",
+                "articleProductName": "Armature, starter",
+                "articleCriteria": null,
+                "quantity": 1,
+                "orderInList": 4
+              },
+              {
+                "articleNo": "1 004 336 567",
+                "articleStatus": "Normal",
+                "articleProductName": "Holder, carbon brushes",
+                "articleCriteria": null,
+                "quantity": 1,
+                "orderInList": 5
+              },
+              {
+                "articleNo": "1 006 209 789",
+                "articleStatus": "on demand",
+                "articleProductName": "Freewheel Gear, starter",
+                "articleCriteria": null,
+                "quantity": 1,
+                "orderInList": 6
+              },
+              {
+                "articleNo": "2 339 305 325",
+                "articleStatus": "no longer deliverable by the manufacturer",
+                "articleProductName": "Solenoid Switch, starter",
+                "articleCriteria": null,
+                "quantity": 1,
+                "orderInList": 7
+              }
+            ]
+          }

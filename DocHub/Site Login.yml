@@ -1,0 +1,39 @@
+info:
+  name: Site Login
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{BASE_API}}.auth.site_login"
+  body:
+    type: json
+    data: |-
+      {
+          "ddd": 123,
+          "json_data": {
+              "site": "staff.local",
+              "email": "{{TEST_USER}}",
+              "password": "Asdf@12345",
+              "fcm_token": "TEST_TOKEN",
+              "device_hw_id": "device_hw_id",
+              "device_hw_model": "device_hw_model"
+          }
+      }
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // Extract the cookie value from the response headers
+        var responseBody = res.getBody();
+
+        // Set the cookie value as an environment variable
+        bru.setEnvVar('auth_token', responseBody.message.data.auth_token);
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,43 @@
+info:
+  name: Create Folder
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{BASE_API}}.home_features.doc_hub.index.create_folder"
+  headers:
+    - name: Cache-Control
+      value: no-cache
+    - name: Postman-Token
+      value: <calculated when request is sent>
+    - name: Content-Type
+      value: application/json
+    - name: Content-Length
+      value: <calculated when request is sent>
+    - name: Host
+      value: <calculated when request is sent>
+    - name: User-Agent
+      value: PostmanRuntime/7.39.1
+    - name: Accept
+      value: "*/*"
+    - name: Accept-Encoding
+      value: gzip, deflate, br
+    - name: Connection
+      value: keep-alive
+    - name: Authorization
+      value: "{{auth_token}}"
+  body:
+    type: json
+    data: |-
+      {
+          "folder_name": "my-files-inner2",
+          "folder": "Home/DocHub/user@gmail.com/my-files"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

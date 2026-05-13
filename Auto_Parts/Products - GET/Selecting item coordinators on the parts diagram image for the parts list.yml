@@ -1,0 +1,161 @@
+info:
+  name: Selecting item coordinators on the parts diagram image for the parts list
+  type: http
+  seq: 16
+
+http:
+  method: GET
+  url: "{{base_url}}/articles/selecting-item-coordinators-on-the-parts-diagram-image-for-the-parts-list/article-id/124926"
+  headers:
+    - name: x-rapidapi-host
+      value: auto-parts-catalog.p.rapidapi.com
+    - name: x-rapidapi-key
+      value: "{{api_key}}"
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        // aws item:
+        // https://www.amazon.com/KAX-Compatible-Palisade-Entourage-Replacement/dp/B0F3D8M2S8/ref=sr_1_1_sspa?dib=eyJ2IjoiMSJ9.5nooGR1X38TK-XYVqZDQMonys88gWsA2LE9l4tmh22mZa8SzIE43uWcldnR0gYAmsyTavuk75rYGpMFoGyrZOTGj6DgMXY6V7lS_a9VI-HMQFumoWGmRef6Sj4MzpnTimpjIKoPwC3B2syVwH-Izi4OqQ575PAWTzV3xxzWQpG-7BOWmwWlSq4d4w9PXR8ylZfaK5vTyK_-0b1qBxzmvK5hkp3jmDYNox6Knh8Go-uo.4TMmtlkLmAYF88y8FR1ZWm5Xi1soWAB1yP4m01Slkqc&dib_tag=se&keywords=2021%2Bkia%2Bsorento%2Bwater%2Bpump&qid=1776840793&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&th=1
+
+        // OEM Used
+        // 251003C130
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+
+examples:
+  - name: example
+    request:
+      url: "{{base_url}}/articles/selecting-item-coordinators-on-the-parts-diagram-image-for-the-parts-list/article-id/124926"
+      method: GET
+      headers:
+        - name: x-rapidapi-host
+          value: auto-parts-catalog.p.rapidapi.com
+        - name: x-rapidapi-key
+          value: "{{api_key}}"
+    response:
+      status: 200
+      statusText: OK
+      headers:
+        - name: date
+          value: Thu, 23 Apr 2026 08:03:37 GMT
+        - name: content-type
+          value: application/json
+        - name: transfer-encoding
+          value: chunked
+        - name: connection
+          value: keep-alive
+        - name: cache-control
+          value: max-age=0, must-revalidate, private
+        - name: expires
+          value: Thu, 23 Apr 2026 08:03:37 GMT
+        - name: x-frame-options
+          value: SAMEORIGIN, DENY
+        - name: vary
+          value: Accept-Encoding
+        - name: referrer-policy
+          value: no-referrer-when-downgrade, strict-origin-when-cross-origin
+        - name: x-xss-protection
+          value: 1; mode=block
+        - name: x-content-type-options
+          value: nosniff, nosniff
+        - name: x-ratelimit-requests-limit
+          value: "20000"
+        - name: x-ratelimit-requests-remaining
+          value: "19968"
+        - name: x-ratelimit-requests-reset
+          value: "2535275"
+        - name: server
+          value: RapidAPI-0.0.30
+        - name: x-rapidapi-version
+          value: 0.0.30
+        - name: x-rapidapi-region
+          value: AWS - eu-central-1
+        - name: x-rapidapi-request-id
+          value: 4e195e65eea83ef69907c7cc6a3bfcee8eafb31a957a24ddd7de41b27c0a62e5
+      body:
+        type: json
+        data: |-
+          [
+            {
+              "articleId": 4952839,
+              "articleNo": "862.562",
+              "supplierId": 10,
+              "supplierName": "ELRING",
+              "articleMediaFileName": "ddf4b23512565626c8b165860fd546a71904f999.webp",
+              "articleMediaType": "JPG",
+              "senCoordId": 6,
+              "senCoordX": 243,
+              "senCoordY": 239,
+              "senCoordWidth": 188,
+              "senCoordHeight": 188,
+              "senCordType": "Circle",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/10/ddf4b23512565626c8b165860fd546a71904f999.webp"
+            },
+            {
+              "articleId": 124918,
+              "articleNo": "001.796",
+              "supplierId": 10,
+              "supplierName": "ELRING",
+              "articleMediaFileName": "ddf4b23512565626c8b165860fd546a71904f999.webp",
+              "articleMediaType": "JPG",
+              "senCoordId": 1,
+              "senCoordX": 155,
+              "senCoordY": 86,
+              "senCoordWidth": 158,
+              "senCoordHeight": 158,
+              "senCordType": "Circle",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/10/ddf4b23512565626c8b165860fd546a71904f999.webp"
+            },
+            {
+              "articleId": 3306735,
+              "articleNo": "432.040",
+              "supplierId": 10,
+              "supplierName": "ELRING",
+              "articleMediaFileName": "ddf4b23512565626c8b165860fd546a71904f999.webp",
+              "articleMediaType": "JPG",
+              "senCoordId": 3,
+              "senCoordX": 503,
+              "senCoordY": 304,
+              "senCoordWidth": 126,
+              "senCoordHeight": 126,
+              "senCordType": "Circle",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/10/ddf4b23512565626c8b165860fd546a71904f999.webp"
+            },
+            {
+              "articleId": 3442627,
+              "articleNo": "470.290",
+              "supplierId": 10,
+              "supplierName": "ELRING",
+              "articleMediaFileName": "ddf4b23512565626c8b165860fd546a71904f999.webp",
+              "articleMediaType": "JPG",
+              "senCoordId": 4,
+              "senCoordX": 469,
+              "senCoordY": 111,
+              "senCoordWidth": 128,
+              "senCoordHeight": 128,
+              "senCordType": "Circle",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/10/ddf4b23512565626c8b165860fd546a71904f999.webp"
+            },
+            {
+              "articleId": 1014216,
+              "articleNo": "111.104",
+              "supplierId": 10,
+              "supplierName": "ELRING",
+              "articleMediaFileName": "ddf4b23512565626c8b165860fd546a71904f999.webp",
+              "articleMediaType": "JPG",
+              "senCoordId": 5,
+              "senCoordX": 532,
+              "senCoordY": 206,
+              "senCoordWidth": 98,
+              "senCoordHeight": 98,
+              "senCordType": "Circle",
+              "s3image": "https://fsn1.your-objectstorage.com/tecdoc2025/media_files/images/10/ddf4b23512565626c8b165860fd546a71904f999.webp"
+            }
+          ]

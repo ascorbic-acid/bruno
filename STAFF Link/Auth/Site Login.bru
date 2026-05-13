@@ -1,0 +1,50 @@
+meta {
+  name: Site Login
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{BASE_API}}.auth.site_login
+  body: json
+  auth: inherit
+}
+
+headers {
+  Cache-Control: no-cache
+  Postman-Token: <calculated when request is sent>
+  Content-Type: application/json
+  Content-Length: <calculated when request is sent>
+  Host: <calculated when request is sent>
+  User-Agent: PostmanRuntime/7.39.1
+  Accept: */*
+  Accept-Encoding: gzip, deflate, br
+  Connection: keep-alive
+}
+
+body:json {
+  {
+      "ddd": 123,
+      "json_data": {
+          "site": "staff.local",
+          "email": "{{TEST_USER}}",
+          "password": "Asdf@12345",
+          "fcm_token": "TEST_TOKEN",
+          "device_hw_id": "device_hw_id",
+          "device_hw_model": "device_hw_model"
+      }
+  }
+}
+
+script:post-response {
+  // Extract the cookie value from the response headers
+  var responseBody = res.getBody();
+  
+  // Set the cookie value as an environment variable
+  bru.setEnvVar('auth_token', responseBody.message.data.auth_token);
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

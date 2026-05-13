@@ -1,0 +1,24 @@
+info:
+  name: Get OEM Fitments
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://tors.local:8000/api/method/torous_backend.features.fitment.index.get_fitments
+  headers:
+    - name: Authorization
+      value: token aeeb0ac1ff10d59:dbcc1a4a086fc85
+  body:
+    type: json
+    data: |-
+      {
+        "oemNumber": "12317560988"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
